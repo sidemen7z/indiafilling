@@ -1043,51 +1043,6 @@ export const serviceDetails = {
         ]
     },
 
-    'ITR Filing': {
-        description: `Income Tax Return (ITR) filing is the annual process of reporting income, taxes paid, and claiming refunds to the Income Tax Department. It's mandatory for individuals and businesses with taxable income exceeding basic exemption limits. Timely ITR filing ensures tax compliance and enables various financial benefits.`,
-        benefits: [
-            'Legal compliance with IT Act',
-            'Income and address proof',
-            'Required for visa applications',
-            'Necessary for bank loans',
-            'Claim tax refunds',
-            'Carry forward losses',
-            'Avoid penalty and prosecution',
-            'Financial credibility'
-        ],
-        documents: [
-            'Form 16/16A (TDS certificates)',
-            'Bank statements (saving/current)',
-            'Interest certificates',
-            'Capital gains statements',
-            'Investment proofs (80C, 80D, etc.)',
-            'Home loan interest certificate',
-            'Rent receipts (for HRA)',
-            'Business income details (for self-employed)',
-            'Previous year ITR (if applicable)'
-        ],
-        process: [
-            'Calculate total income and tax liability',
-            'Choose appropriate ITR form',
-            'Login to Income Tax e-filing portal',
-            'Fill income details and deductions',
-            'Verify tax computation',
-            'Submit return electronically',
-            'E-verify using Aadhaar OTP/DSC/EVC'
-        ],
-        timeline: 'Due date: 31st July (individuals), 31st October (audit cases)',
-        faqs: [
-            {
-                question: 'Which ITR form should I file?',
-                answer: 'ITR-1 for salary income, ITR-2 for capital gains, ITR-3 for business income (individuals), ITR-4 for presumptive income, ITR-5/6 for firms/companies, ITR-7 for trusts.'
-            },
-            {
-                question: 'What happens if I don\'t file ITR?',
-                answer: 'Non-filing attracts penalty up to ₹10,000, loss of refunds, inability to carry forward losses, and prosecution in serious cases.'
-            }
-        ]
-    },
-
     'GST Cancellation': {
         description: `GST Cancellation is the process of surrendering GST registration when business is closed, discontinued, or no longer required. It can be voluntary (by taxpayer) or suo-moto (by department). Proper cancellation ensures no future compliance burden and protects from penalties for non-filing.`,
         benefits: [
