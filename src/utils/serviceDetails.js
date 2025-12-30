@@ -1425,6 +1425,109 @@ export const serviceDetails = {
                 answer: 'Yes, ISO 9001 is applicable to organizations of all sizes. There are consultants who specialize in helping small businesses achieve certification.'
             }
         ]
+    },
+
+    'ITR Filing': {
+        description: `Income Tax Return (ITR) Filing is mandatory for individuals and businesses earning above the taxable limit. Get your ITR filed starting at ₹499 with expert CA assistance. Timely ITR filing helps you claim refunds, apply for loans, get visas, and maintain a clean financial record. We provide same-day filing service for all ITR forms.`,
+        pricing: {
+            individual: '₹499 (ITR-1, ITR-4)',
+            business: '₹1,999 (Proprietorship - ITR-3)',
+            partnership: '₹4,999 (Partnership/LLP - ITR-5)',
+            company: '₹9,999 (Private Limited - ITR-6)',
+            timeline: 'Same day filing',
+            includes: [
+                'Expert CA consultation',
+                'Income computation and tax calculation',
+                'Form selection and preparation',
+                'Online ITR filing',
+                'ITR-V acknowledgment',
+                'E-verification support',
+                'Refund tracking assistance'
+            ]
+        },
+        itrForms: {
+            itr1: 'ITR-1 (Sahaj) - Salaried individuals - ₹499',
+            itr2: 'ITR-2 - Multiple properties, capital gains - ₹1,999',
+            itr3: 'ITR-3 - Business/Professional income - ₹1,999',
+            itr4: 'ITR-4 (Sugam) - Presumptive income - ₹499',
+            itr5: 'ITR-5 - Partnership/LLP - ₹4,999',
+            itr6: 'ITR-6 - Companies - ₹9,999',
+            itr7: 'ITR-7 - Trusts, political parties - ₹9,999'
+        },
+        benefits: [
+            'Tax Refund - Claim refund of excess tax paid',
+            'Loan Applications - Required for home loans, car loans, personal loans',
+            'Visa Processing - Mandatory for visa applications to many countries',
+            'Carry Forward Losses - Set off losses against future income',
+            'Avoid Penalties - Prevent late filing penalties and interest',
+            'Financial Proof - Serves as income proof for various purposes',
+            'Clean Record - Maintain compliance with tax laws',
+            'Quick Processing - Faster refunds with timely filing'
+        ],
+        whoShouldFile: [
+            'Individuals with income exceeding ₹2.5 lakhs (₹3L for senior citizens)',
+            'Individuals claiming tax refund',
+            'Individuals with foreign assets or income',
+            'Companies and firms (mandatory regardless of profit/loss)',
+            'Individuals depositing ₹1 crore+ in bank accounts',
+            'Anyone wanting to carry forward losses'
+        ],
+        documents: [
+            'PAN Card and Aadhaar Card',
+            'Form 16 (for salaried individuals)',
+            'Form 26AS (Tax Credit Statement)',
+            'Bank statements and interest certificates',
+            'Capital gains statements (if applicable)',
+            'House property details and home loan certificate',
+            'Investment proofs (80C, 80D, etc.)',
+            'Business books of accounts (for business income)',
+            'TDS certificates (Form 16A)'
+        ],
+        process: [
+            'Document Collection - Gather Form 16, investment proofs, bank statements',
+            'Income Computation - Calculate total income from all sources',
+            'Tax Calculation - Compute tax liability and deductions',
+            'Form Selection - Choose appropriate ITR form',
+            'Form Preparation - Fill ITR with accurate details',
+            'Online Filing - Submit on income tax e-filing portal',
+            'E-verification - Verify using Aadhaar OTP/Net Banking/DSC',
+            'Acknowledgment - Download ITR-V for records'
+        ],
+        timeline: 'Same day filing',
+        faqs: [
+            {
+                question: 'What is the last date for ITR filing?',
+                answer: 'For individuals (non-audit), the due date is 31st July. For businesses requiring audit and companies, it is 31st October. Late filing attracts penalties of ₹5,000 (₹1,000 if income < ₹5 lakhs).'
+            },
+            {
+                question: 'Which ITR form should I file?',
+                answer: 'ITR-1 for salaried individuals with simple income. ITR-2 for capital gains or multiple properties. ITR-3 for business income. ITR-4 for presumptive income. Our CA will help you choose the right form.'
+            },
+            {
+                question: 'Can I file ITR if my income is below taxable limit?',
+                answer: 'Yes, you can file ITR voluntarily even if income is below the taxable limit. It is beneficial for claiming refunds, loan applications, and visa processing.'
+            },
+            {
+                question: 'How long does it take to get ITR refund?',
+                answer: 'After successful e-verification, ITR refunds are typically processed within 20-45 days and credited directly to your bank account.'
+            },
+            {
+                question: 'What is e-verification?',
+                answer: 'E-verification is the process of verifying your ITR electronically using Aadhaar OTP, Net Banking, or Digital Signature. It is mandatory for processing your return.'
+            },
+            {
+                question: 'Can I revise my ITR after filing?',
+                answer: 'Yes, you can file a revised return if you discover any mistake. Revised return can be filed before the end of the assessment year or before assessment completion.'
+            },
+            {
+                question: 'What is the penalty for late ITR filing?',
+                answer: 'Late filing penalty is ₹5,000 (₹1,000 if total income < ₹5 lakhs). Additionally, interest under section 234A is charged on tax due.'
+            },
+            {
+                question: 'Do I need CA for ITR filing?',
+                answer: 'While simple ITR-1 can be filed yourself, having a CA ensures accuracy, maximizes deductions, and prevents errors that could lead to notices or penalties.'
+            }
+        ]
     }
 };
 
