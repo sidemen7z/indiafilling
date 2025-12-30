@@ -95,11 +95,83 @@ const ServicePage = ({ service }) => {
           </div>
 
           <div className={styles.serviceContent}>
+            {/* Pricing Section (if available) */}
+            {details.pricing && (
+              <div className={styles.pricingSection}>
+                <h2 className={styles.sectionTitle}>
+                  <i className="fas fa-tag"></i> Pricing & Timeline
+                </h2>
+                <div className={styles.pricingCard}>
+                  <div className={styles.priceHeader}>
+                    <span className={styles.currentPrice}>{details.pricing.standard || details.pricing.total}</span>
+                    {details.pricing.original && (
+                      <span className={styles.originalPrice}>{details.pricing.original}</span>
+                    )}
+                  </div>
+                  <div className={styles.timeline}>
+                    <i className="fas fa-clock"></i>
+                    <strong>Timeline:</strong> {details.pricing.timeline}
+                  </div>
+                  {details.pricing.includes && (
+                    <div className={styles.includes}>
+                      <h3>What's Included:</h3>
+                      <ul>
+                        {details.pricing.includes.map((item, index) => (
+                          <li key={index}>
+                            <i className="fas fa-check"></i>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {details.pricing.govtFee && (
+                    <div className={styles.govtFee}>
+                      <strong>Government Fee:</strong> {details.pricing.govtFee}
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
+
             {/* Overview Section */}
             <div className={styles.overviewSection}>
               <h2 className={styles.sectionTitle}>Overview</h2>
               <p className={styles.description}>{details.description}</p>
             </div>
+
+            {/* Threshold Limits (for GST) */}
+            {details.thresholdLimits && (
+              <div className={styles.thresholdSection}>
+                <h2 className={styles.sectionTitle}>
+                  <i className="fas fa-info-circle"></i> {details.thresholdLimits.title}
+                </h2>
+                <div className={styles.thresholdGrid}>
+                  {details.thresholdLimits.categories.map((category, index) => (
+                    <div key={index} className={styles.thresholdCard}>
+                      <h3>{category.type}</h3>
+                      <p>{category.limit}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Trademark Classes */}
+            {details.trademarkClasses && (
+              <div className={styles.classesSection}>
+                <h2 className={styles.sectionTitle}>
+                  <i className="fas fa-list"></i> Trademark Classes
+                </h2>
+                <div className={styles.classesInfo}>
+                  <p><strong>Total Classes:</strong> {details.trademarkClasses.total}</p>
+                  <p><strong>Goods:</strong> {details.trademarkClasses.goodsClasses}</p>
+                  <p><strong>Services:</strong> {details.trademarkClasses.servicesClasses}</p>
+                  <p><strong>Classification:</strong> {details.trademarkClasses.classification}</p>
+                  <p className={styles.note}>{details.trademarkClasses.note}</p>
+                </div>
+              </div>
+            )}
 
             {/* Benefits Section */}
             <div className={styles.benefitsSection}>
@@ -121,6 +193,79 @@ const ServicePage = ({ service }) => {
               <h2 className={styles.sectionTitle}>
                 <i className="fas fa-file-alt"></i> Documents Required
               </h2>
+
+              {/* Categorized documents (for Pvt Ltd, Trademark) */}
+              {details.documentsRequired && (
+                <div className={styles.documentCategories}>
+                  {details.documentsRequired.indianNationals && (
+                    <div className={styles.docCategory}>
+                      <h3>For Indian Nationals:</h3>
+                      <ul>
+                        {details.documentsRequired.indianNationals.map((doc, index) => (
+                          <li key={index}>
+                            <i className="fas fa-folder"></i>
+                            {doc}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {details.documentsRequired.foreignNationals && (
+                    <div className={styles.docCategory}>
+                      <h3>For Foreign Nationals:</h3>
+                      <ul>
+                        {details.documentsRequired.foreignNationals.map((doc, index) => (
+                          <li key={index}>
+                            <i className="fas fa-folder"></i>
+                            {doc}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {details.documentsRequired.registeredOffice && (
+                    <div className={styles.docCategory}>
+                      <h3>For Registered Office:</h3>
+                      <ul>
+                        {details.documentsRequired.registeredOffice.map((doc, index) => (
+                          <li key={index}>
+                            <i className="fas fa-folder"></i>
+                            {doc}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {details.documentsRequired.individuals && (
+                    <div className={styles.docCategory}>
+                      <h3>For Individuals/Sole Proprietors:</h3>
+                      <ul>
+                        {details.documentsRequired.individuals.map((doc, index) => (
+                          <li key={index}>
+                            <i className="fas fa-folder"></i>
+                            {doc}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {details.documentsRequired.partnershipLlpCompany && (
+                    <div className={styles.docCategory}>
+                      <h3>For Partnership/LLP/Company:</h3>
+                      <ul>
+                        {details.documentsRequired.partnershipLlpCompany.map((doc, index) => (
+                          <li key={index}>
+                            <i className="fas fa-folder"></i>
+                            {doc}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Standard document list */}
               <ul className={styles.documentList}>
                 {details.documents.map((doc, index) => (
                   <li key={index}>
@@ -151,6 +296,39 @@ const ServicePage = ({ service }) => {
                 <strong>Expected Timeline:</strong> {details.timeline}
               </div>
             </div>
+
+            {/* Common Mistakes (if available) */}
+            {details.commonMistakes && (
+              <div className={styles.mistakesSection}>
+                <h2 className={styles.sectionTitle}>
+                  <i className="fas fa-exclamation-triangle"></i> Common Mistakes to Avoid
+                </h2>
+                <ul className={styles.mistakesList}>
+                  {details.commonMistakes.map((mistake, index) => (
+                    <li key={index}>
+                      <i className="fas fa-times-circle"></i>
+                      {mistake}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Trademark Types (if available) */}
+            {details.trademarkTypes && (
+              <div className={styles.typesSection}>
+                <h2 className={styles.sectionTitle}>
+                  <i className="fas fa-th-large"></i> Types of Trademarks
+                </h2>
+                <div className={styles.typesGrid}>
+                  {details.trademarkTypes.map((type, index) => (
+                    <div key={index} className={styles.typeCard}>
+                      <p>{type}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* FAQs Section */}
             <div className={styles.faqSection}>

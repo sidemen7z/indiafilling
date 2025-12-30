@@ -174,17 +174,52 @@ export const serviceDetails = {
     },
 
     'Private Limited Company': {
-        description: `A Private Limited Company is the most preferred business structure for startups and growing businesses in India. It offers limited liability, separate legal entity status, and perpetual succession. This structure is ideal for businesses looking to raise venture capital funding and scale operations.`,
+        description: `A Private Limited Company is the most preferred business structure for startups and growing businesses in India. Get incorporated in 14-21 days with complete expert assistance. It offers limited liability, separate legal entity status, and perpetual succession. This structure is ideal for businesses looking to raise venture capital funding and scale operations.`,
+        pricing: {
+            standard: '₹1,499 + Govt. Fee',
+            original: '₹2,999',
+            timeline: '14-21 days',
+            includes: [
+                'Expert assisted process',
+                'Company name filing (filed in 2-3 days)',
+                'DSC (Digital Signature Certificate) for 2 Directors (in 3-4 days)',
+                'SPICe+ form filing (in 10 days)',
+                'Certificate of Incorporation (issued in 14-21 days)',
+                'Company PAN + TAN',
+                'DIN (Director Identification Number) for directors',
+                'Welcome Kit (Post-incorporation compliance checklist)'
+            ]
+        },
         benefits: [
-            'Limited liability protection for shareholders',
-            'Separate legal entity with perpetual succession',
+            'Limited Liability - Personal assets of shareholders are protected',
+            'Legal Independence - The company is a separate legal person in the eyes of the law',
+            'Tax Benefits - Access to various tax deductions and business expense claims',
+            'Perpetual Succession - The company continues to exist even if owners change',
             'Easy to raise funding from investors and VCs',
             'Higher credibility and brand value',
             'Professional business structure',
             'Easy transfer of ownership',
-            'Tax benefits and deductions available',
             'Ability to attract and retain talent with ESOPs'
         ],
+        documentsRequired: {
+            indianNationals: [
+                'PAN Card (mandatory)',
+                'Identity Proof (Aadhar/Passport/Voter ID/Driving License)',
+                'Recent Utility Bill or Bank Statement (< 2 months)'
+            ],
+            foreignNationals: [
+                'Passport (mandatory)',
+                'Address Proof (DL/Bank Statement/Residence Card)'
+            ],
+            registeredOffice: [
+                'Utility Bill (< 30 days)',
+                'Rent Agreement or NOC from the property owner'
+            ],
+            corporateShareholders: [
+                'Board Resolution',
+                'Incorporation Certificate'
+            ]
+        },
         documents: [
             'PAN Cards of all directors and shareholders',
             'Aadhaar/Passport of directors',
@@ -196,16 +231,25 @@ export const serviceDetails = {
             'Bank statements of directors'
         ],
         process: [
-            'DSC procurement for directors',
-            'DIN application for all directors',
-            'Name reservation via RUN service',
-            'Filing SPICe+ form with attachments',
-            'MOA and AOA preparation',
-            'Certificate of Incorporation',
-            'PAN, TAN, and bank account opening'
+            'Obtain DSC - All directors must obtain a valid Digital Signature Certificate',
+            'Apply for DIN - Directors need a unique identification number from the MCA',
+            'Name Approval - Reserve a unique company name via SPICe+ Part A',
+            'Documentation - Gather identity/address proofs and office location proofs',
+            'Filing SPICe+ - Submit Part B, AGILE-PRO, eMOA, and eAOA for incorporation',
+            'PAN/TAN/GST - Simultaneous application during the incorporation process',
+            'RoC Verification - The Registrar of Companies reviews and issues the Certificate of Incorporation',
+            'Post-Registration - Open bank account, issue shares, and maintain compliance'
         ],
-        timeline: '15-20 working days',
+        timeline: '14-21 working days',
         faqs: [
+            {
+                question: 'What is a Private Limited Company?',
+                answer: 'A Private Limited Company is a privately held entity with up to 200 shareholders, offering limited liability protection and separate legal status. It\'s the most popular structure for startups and growing businesses.'
+            },
+            {
+                question: 'How much does it cost to register a Private Limited Company?',
+                answer: 'Government fees range from ₹1,000–₹2,000 depending on authorized capital. Including professional fees, the total cost typically ranges between ₹6,000–₹15,000. Our standard package starts at ₹1,499 + Govt fees.'
+            },
             {
                 question: 'What is the minimum capital required?',
                 answer: 'There is no minimum capital requirement for a Private Limited Company. You can start with any amount, even ₹1.'
@@ -213,6 +257,18 @@ export const serviceDetails = {
             {
                 question: 'How many directors and shareholders are required?',
                 answer: 'A Private Limited Company requires a minimum of 2 directors and 2 shareholders (can be the same persons). Maximum 200 shareholders are allowed.'
+            },
+            {
+                question: 'Is a DSC mandatory for company registration?',
+                answer: 'Yes, Class III Digital Signature Certificates are required for all proposed directors to sign electronic forms during the incorporation process.'
+            },
+            {
+                question: 'Can a salaried person be a director?',
+                answer: 'Yes, a salaried person can be a director unless their employment contract specifically restricts them from taking up directorship in other companies.'
+            },
+            {
+                question: 'What is the SPICe+ form?',
+                answer: 'SPICe+ is a consolidated form that combines name approval, incorporation, DIN allotment, PAN, TAN, and other statutory registrations into a single application, making the process faster and simpler.'
             }
         ]
     },
@@ -743,46 +799,91 @@ export const serviceDetails = {
     },
 
     'GST Registration': {
-        description: `Goods and Services Tax (GST) Registration is mandatory for businesses with turnover exceeding ₹40 lakhs (₹20 lakhs for services, ₹10 lakhs in special category states). It's required for inter-state supplies, e-commerce sellers, and certain specified businesses. GST registration provides a unique 15-digit GSTIN and enables legal tax compliance.`,
+        description: `Goods and Services Tax (GST) Registration is mandatory for businesses with turnover exceeding specified limits. Get your GST Number in 4 days with expert assistance. GST registration provides a unique 15-digit GSTIN, enables input tax credit claims, and is essential for legal business operations across India.`,
+        pricing: {
+            standard: '₹499',
+            original: '₹999',
+            timeline: '48 hours filing, 4 days for GSTIN',
+            includes: [
+                'Expert GST Form Filing',
+                'GST Certificate (upon government approval)',
+                'Expert Consultation',
+                'Document verification assistance'
+            ]
+        },
         benefits: [
-            'Legal recognition as a supplier',
-            'Input tax credit on purchases',
+            'Input Tax Credit - Claim credit for taxes paid on purchases',
+            'Legal Recognition - Legally recognized as a supplier of goods/services',
+            'Interstate Sales - Sell goods/services across state borders without restrictions',
+            'E-commerce Access - Mandatory for selling on platforms like Amazon/Flipkart',
+            'Enhanced business credibility and professional image',
             'Nationwide business operations',
-            'Required for e-commerce business',
             'Mandatory for government tenders',
-            'Enhanced business credibility',
-            'Easy interstate transactions',
             'Composition scheme benefits (if eligible)'
         ],
+        thresholdLimits: {
+            title: 'Who Should Apply for GST Registration?',
+            categories: [
+                {
+                    type: 'Service Providers',
+                    limit: 'Aggregate turnover > ₹20 Lakhs (₹10 Lakhs for Special Category States)'
+                },
+                {
+                    type: 'Goods Suppliers',
+                    limit: 'Aggregate turnover > ₹40 Lakhs'
+                },
+                {
+                    type: 'Interstate Business',
+                    limit: 'Mandatory regardless of turnover'
+                },
+                {
+                    type: 'E-commerce Sellers',
+                    limit: 'Mandatory for selling through platforms'
+                }
+            ]
+        },
         documents: [
-            'PAN Card of business/proprietor',
-            'Aadhaar Card',
-            'Business registration certificate',
-            'Address proof of principal place of business',
-            'Bank account statement/cancelled cheque',
+            'PAN Card & Aadhaar Card of proprietor/partners/directors',
+            'Passport-sized photograph',
+            'Bank account details (Cancelled cheque or bank statement)',
+            'Address Proof (Electricity bill, Rent agreement, or NOC from property owner)',
+            'Business registration certificate (for companies/LLPs)',
             'Digital signature or E-sign',
-            'Photographs of proprietor/partners/directors',
-            'Rent agreement/ownership documents',
-            'Authorization letter and board resolution'
+            'Authorization letter and board resolution (for companies)'
         ],
         process: [
-            'Visit GST portal and register',
-            'Fill Part A of Form GST REG-01',
-            'Receive Temporary Reference Number (TRN)',
-            'Upload required documents in Part B',
-            'ARN generation after submission',
-            'Verification by GST officer',
-            'GSTIN allotment and certificate download'
+            'Expert Consultation - Connect with a GST expert to understand requirements',
+            'Document Submission - Upload digital copies of required documents',
+            'Application Filing - Professionals file the GST REG-01 form on the portal',
+            'GSTIN Receipt - Receive your GST number and certificate after government verification'
         ],
         timeline: '3-7 working days',
+        commonMistakes: [
+            'Incorrect Documentation (mismatch in names/addresses)',
+            'Inaccurate Invoice Details',
+            'Missed Deadlines for Return Filing',
+            'Wrong selection of GST Composition Scheme'
+        ],
         faqs: [
             {
-                question: 'What is the GST turnover limit for registration?',
-                answer: 'GST registration is mandatory if annual turnover exceeds ₹40 lakhs for goods (₹20 lakhs for services). Special category states have ₹10/20 lakh limits.'
+                question: 'How long does GST registration take?',
+                answer: 'Usually 3-7 working days. With our expert filing service, your application is filed within 48 hours, and you receive your GSTIN in 4 days on average.'
+            },
+            {
+                question: 'Is GST registration mandatory for everyone?',
+                answer: 'GST registration is mandatory only if turnover exceeds ₹40 lakhs (goods) or ₹20 lakhs (services). However, it\'s mandatory for interstate business and e-commerce sellers regardless of turnover.'
             },
             {
                 question: 'Can I register for GST voluntarily?',
-                answer: 'Yes, you can register for GST voluntarily even if your turnover is below the threshold limit to claim input tax credit and expand business.'
+                answer: 'Yes, you can register voluntarily to claim Input Tax Credit and increase business credibility, even if your turnover is below the threshold limit.'
+            },
+            {
+                question: 'What is the GST composition scheme?',
+                answer: 'The composition scheme is for small taxpayers with turnover up to ₹1.5 crore. It offers a simplified compliance mechanism with lower tax rates but no input tax credit.'
+            },
+            {
+                question: 'What documents are required for GST registration?',
+                answer: 'You need PAN Card, Aadhaar Card, passport photo, bank details, and address proof. For companies, additional documents like incorporation certificate and board resolution are required.'
             }
         ]
     },
@@ -1102,21 +1203,55 @@ export const serviceDetails = {
     },
 
     'Trademark Registration': {
-        description: `Trademark Registration provides legal protection to your brand name, logo, or tagline. It gives exclusive rights to use the mark and prevents unauthorized usage by competitors. Registered trademarks can be used with ® symbol and are valid for 10 years (renewable indefinitely).`,
+        description: `Trademark Registration provides legal protection to your brand name, logo, or tagline under the Trade Marks Act, 1999. Register your trademark starting at ₹5,999 and get exclusive legal rights to use the mark. Registered trademarks prevent unauthorized usage by competitors, can be used with ® symbol, and are valid for 10 years (renewable indefinitely).`,
+        pricing: {
+            professionalFee: '₹1,499',
+            govtFee: '₹4,500 (Individuals/MSMEs/Startups) or ₹9,000 (Others)',
+            total: 'Starting from ₹5,999',
+            timeline: '3 working days for application filing, 18-24 months for certificate',
+            includes: [
+                '30-minute consultation with a Trademark Expert',
+                'Thorough Trademark Search to avoid objections',
+                'Assistance in selecting the correct Trademark Class',
+                'Preparation and filing of Form TM-A',
+                'Complimentary Form 48 (Power of Attorney)',
+                'TM Receipt issued within 3 working days'
+            ]
+        },
         benefits: [
-            'Exclusive rights to use the trademark',
-            'Legal protection against infringement',
-            'Brand value and recognition',
-            'Competitive advantage',
-            'Can be licensed or franchised',
-            'Intellectual property asset',
-            'Valid for 10 years (renewable)',
-            'Nationwide protection',
-            'Use ® symbol'
+            'Exclusive legal rights to use the trademark',
+            'Protection against infringement - Legal action against unauthorized use',
+            'Brand trust - Builds customer confidence and brand recognition',
+            'Use of ™ and ® symbols - Professional brand identity',
+            'Competitive advantage in the market',
+            'Can be licensed or franchised for additional revenue',
+            'Intellectual property asset with monetary value',
+            'Valid for 10 years (renewable indefinitely)',
+            'Nationwide protection across India'
         ],
+        trademarkClasses: {
+            total: 45,
+            goodsClasses: 'Classes 1-34 for goods',
+            servicesClasses: 'Classes 35-45 for services',
+            classification: 'NICE Classification',
+            note: 'Selection is based on the nature of the product/service and industry'
+        },
+        documentsRequired: {
+            individuals: [
+                'Identity proof (Aadhaar/PAN/Passport)',
+                'Address proof (Utility bill/Bank statement)',
+                'Logo (optional, if registering a logo)',
+                'User Affidavit (for claiming prior use)'
+            ],
+            partnershipLlpCompany: [
+                'Registration certificate',
+                'Power of Attorney (Form 48)',
+                'Identity proof of the signatory'
+            ]
+        },
         documents: [
             'Trademark logo/wordmark',
-            'Applicant ID proof (Aadhaar/PAN)',
+            'Applicant ID proof (Aadhaar/PAN/Passport)',
             'Business registration certificate',
             'Address proof of applicant',
             'Authorized signatory details',
@@ -1125,23 +1260,54 @@ export const serviceDetails = {
             'Trademark search report'
         ],
         process: [
-            'Trademark search and clearance',
-            'Class selection (45 classes available)',
-            'Filing TM application (TM-A form)',
-            'Examination by Registrar',
-            'Publication in TM Journal',
-            'Opposition period (4 months)',
-            'Registration and certificate issuance'
+            'Trademark Search - Identifying unique mark and correct class to avoid conflicts',
+            'Vienna Codification - For marks with visual/logo elements classification',
+            'Filing Application - Submitting Form TM-A with all required documents',
+            'Formalities Check - Initial verification by the trademark registry',
+            'Examination - Checking for absolute/relative grounds of refusal',
+            'Publication - Advertisement in the Trademark Journal for 4 months',
+            'Opposition - Resolving any third-party claims (if raised)',
+            'Registration - Issuance of the Trademark Certificate (valid for 10 years)'
         ],
-        timeline: '12-18 months',
+        timeline: '18-24 months for certificate (3 days for filing)',
+        trademarkTypes: [
+            'Product Mark - For goods and products',
+            'Service Mark - For services',
+            'Certification Mark - Certifies quality/origin',
+            'Collective Mark - Used by members of an association'
+        ],
         faqs: [
             {
-                question: 'Can I use TM before registration?',
-                answer: 'Yes, you can use TM (™) symbol when application is filed. After registration, you can use registered (®) symbol.'
+                question: 'How long does trademark registration take?',
+                answer: 'While the application is filed within 3 working days, the complete registration process and certificate issuance usually takes 18-24 months due to government examination, publication, and opposition periods.'
             },
             {
-                question: 'How long does trademark protection last?',
-                answer: 'Trademark is valid for 10 years from filing date and can be renewed indefinitely every 10 years by paying renewal fees.'
+                question: 'What is the validity of a trademark?',
+                answer: 'A registered trademark is valid for 10 years from the date of filing and can be renewed indefinitely every 10 years by paying the renewal fees.'
+            },
+            {
+                question: 'Can I use TM before registration?',
+                answer: 'Yes, you can use the TM (™) symbol when your application is filed. After registration is complete, you can use the registered (®) symbol.'
+            },
+            {
+                question: 'How much does trademark registration cost?',
+                answer: 'Our professional fee is ₹1,499. Government fees are ₹4,500 for individuals/MSMEs/startups or ₹9,000 for others. Total cost starts from ₹5,999 including all charges.'
+            },
+            {
+                question: 'What are trademark classes?',
+                answer: 'There are 45 trademark classes under NICE Classification - Classes 1-34 for goods and Classes 35-45 for services. You need to select the appropriate class based on your product or service category.'
+            },
+            {
+                question: 'Can I register a trademark for multiple classes?',
+                answer: 'Yes, you can apply for trademark registration in multiple classes. However, you need to pay separate government fees for each class.'
+            },
+            {
+                question: 'What happens if someone opposes my trademark?',
+                answer: 'If opposition is filed during the 4-month publication period, you can file a counter-statement. The matter is then heard by the Trademark Registry, and a decision is made based on merits.'
+            },
+            {
+                question: 'Is trademark search mandatory?',
+                answer: 'While not legally mandatory, trademark search is highly recommended to check if similar marks exist. This helps avoid objections and rejection of your application.'
             }
         ]
     },
