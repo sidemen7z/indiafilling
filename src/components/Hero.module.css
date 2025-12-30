@@ -93,8 +93,11 @@
 }
 
 .textContent {
-  min-height: 160px;
-  /* Reserve space for text to prevent jumping */
+  height: 260px;
+  /* Fixed height to prevent layout shifts */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   margin-bottom: 20px;
 }
 
