@@ -32,3 +32,7 @@ yarn-error.log*
 # OS
 Thumbs.db
 
+# Scraping Data (Keep Secret)
+SCRAPED_SERVICES_DATA.md
+SERVICE_PAGE_TEMPLATE.md
+*_scrape.webp
