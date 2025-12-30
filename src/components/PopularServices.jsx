@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import styles from './PopularServices.module.css';
-import { serviceDetails } from '../utils/serviceDetails';
 
 const PopularServices = () => {
     // Define categories manually to group them logically
@@ -58,8 +57,6 @@ const PopularServices = () => {
                             </div>
                             <ul className={styles.serviceList}>
                                 {cat.services.map((serviceName, sIdx) => {
-                                    // Check if we have an image for this service, else fallback
-                                    const serviceData = serviceDetails[serviceName];
                                     const linkPath = `/service/${encodeURIComponent(serviceName)}`;
 
                                     return (
