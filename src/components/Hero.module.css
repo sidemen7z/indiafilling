@@ -1,6 +1,7 @@
 .hero {
   position: relative;
-  height: 700px;
+  height: 850px;
+  /* Increased height for search bar */
   overflow: hidden;
   margin-top: 0;
 }
@@ -70,18 +71,31 @@
   animation: shimmer 3s infinite;
 }
 
+
+/* Update heroContent to be absolute overlay */
 .heroContent {
-  position: relative;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
   height: 100%;
   display: flex;
   align-items: center;
   z-index: 2;
+  /* Above slider */
+  pointer-events: none;
+  /* Let clicks pass through to background if needed, but we have interactive children */
 }
 
-.heroText {
-  color: var(--white);
-  max-width: 750px;
-  animation: fadeInUp 1s ease-out;
+/* Enable pointer events for children of heroContent */
+.heroContent * {
+  pointer-events: auto;
+}
+
+.textContent {
+  min-height: 160px;
+  /* Reserve space for text to prevent jumping */
+  margin-bottom: 20px;
 }
 
 .heroTitle {
@@ -93,16 +107,35 @@
   color: #FFFFFF;
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
   letter-spacing: -0.02em;
-  animation: fadeInUp 1s ease-out 0.2s both;
+  animation: fadeInUp 0.8s ease-out both;
 }
 
 .heroSubtitle {
   font-size: 1.5rem;
   font-weight: 400;
   margin-bottom: 36px;
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.9);
   line-height: 1.6;
-  animation: fadeInUp 1s ease-out 0.4s both;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+/* Fix Suggestion Hover Visibility */
+.suggestionItem:hover {
+  background: #f0f9ff;
+  /* Light blue background */
+  color: #0284c7;
+  /* Darker blue text */
+  padding-left: 25px;
+}
+
+.suggestionItem i {
+  color: var(--accent-color);
+  font-size: 0.8rem;
+  transition: color 0.2s;
+}
+
+.suggestionItem:hover i {
+  color: #0284c7;
 }
 
 .heroCta {
@@ -353,5 +386,160 @@
 
   .heroIndicators {
     display: none;
+  }
+}
+
+/* Search Bar Styles */
+.searchContainer {
+  position: relative;
+  max-width: 600px;
+  margin-bottom: 35px;
+  /* Increased margin */
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  animation: fadeInUp 1s ease-out 0.5s both;
+  z-index: 50;
+  /* Ensure search container is above other elements */
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+}
+
+.searchIcon {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  padding: 0 15px;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 12px 0;
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.searchInput::placeholder {
+  color: #888;
+}
+
+.searchButton {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.searchButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.suggestionsList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  margin-top: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  z-index: 1000;
+  /* High z-index to overlap CTA buttons */
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.suggestionItem {
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--text-dark);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.suggestionItem:last-child {
+  border-bottom: none;
+}
+
+.suggestionItem:hover {
+  background: var(--bg-light);
+  color: var(--primary-color);
+  padding-left: 25px;
+}
+
+.suggestionItem i {
+  color: var(--accent-color);
+  font-size: 0.8rem;
+}
+
+/* Trust Strip Styles */
+.trustStrip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  /* Darker background for better contrast */
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px 20px;
+  z-index: 20;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-weight: 500;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.trustItem i {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .trustStrip {
+    display: none;
+    /* Hide on mobile to save space */
+  }
+
+  .searchContainer {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .searchButton {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  .suggestionsList {
+    position: relative;
+    /* On mobile, push content down instead of overlapping */
+    z-index: 1;
   }
 }

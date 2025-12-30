@@ -6,6 +6,8 @@ import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import ServicePage from './pages/ServicePage';
 import AdminDashboard from './pages/AdminDashboard';
+import GSTCalculator from './pages/GSTCalculator';
+import ServicePageWrapper from './pages/ServicePageWrapper';
 
 function App() {
   return (
@@ -23,6 +25,11 @@ function App() {
             path="/admin"
             element={<AdminDashboard />}
           />
+          <Route path="/gst-calculator" element={<GSTCalculator />} />
+
+          {/* Dynamic Service Route for Search */}
+          <Route path="/service/:serviceName" element={<ServicePageWrapper />} />
+
           {/* Service Routes */}
           <Route path="/proprietorship" element={<ServicePage service="Proprietorship" />} />
           <Route path="/partnership" element={<ServicePage service="Partnership" />} />

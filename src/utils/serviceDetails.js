@@ -1113,6 +1113,7 @@ export const serviceDetails = {
             'Tax payment challans',
             'Loan and investment documents'
         ],
+
         process: [
             'Initial consultation and requirement gathering',
             'Chart of accounts setup',
@@ -1483,6 +1484,18 @@ export const serviceDetails = {
                 answer: 'While simple ITR-1 can be filed yourself, having a CA ensures accuracy, maximizes deductions, and prevents errors that could lead to notices or penalties.'
             }
         ]
+    },
+    'GST Calculator': {
+        description: 'Free online tool to calculate GST (Goods and Service Tax) inclusive and exclusive amounts easily.',
+        benefits: [
+            'Instant calculation',
+            'Exclusive & Inclusive modes',
+            'Standard rates (5%, 12%, 18%, 28%)',
+            'Error-free results'
+        ],
+        documents: [],
+        process: [],
+        faqs: []
     }
 };
 
