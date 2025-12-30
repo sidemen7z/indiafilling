@@ -490,45 +490,112 @@ export const serviceDetails = {
     },
 
     'FSSAI Registration': {
-        description: `FSSAI (Food Safety and Standards Authority of India) registration/license is mandatory for every food business operator in India. Whether you're a manufacturer, trader, restaurant, or online food delivery, FSSAI ensures your business complies with food safety standards and builds customer trust.`,
+        description: `FSSAI (Food Safety and Standards Authority of India) registration/license is mandatory for every food business operator in India. Get your FSSAI license starting at ₹2,999 and operate your food business legally. Whether you're a manufacturer, trader, restaurant, or online food delivery, FSSAI ensures your business complies with food safety standards and builds customer trust.`,
+        pricing: {
+            basic: '₹2,999 (Turnover < ₹12 Lakhs)',
+            state: '₹4,999 (Turnover ₹12L - ₹20 Cr)',
+            central: '₹9,999 (Turnover > ₹20 Cr)',
+            timeline: '15-60 days (depending on license type)',
+            includes: [
+                'Expert consultation on license type',
+                'Form B preparation and filing',
+                'Document verification assistance',
+                'Follow-up with FSSAI authorities',
+                'FSSAI certificate upon approval',
+                'Guidance on compliance requirements'
+            ]
+        },
+        licenseTypes: {
+            basic: {
+                name: 'FSSAI Basic Registration',
+                turnover: 'Annual turnover < ₹12 Lakhs',
+                validity: '1-5 years',
+                price: '₹2,999'
+            },
+            state: {
+                name: 'FSSAI State License',
+                turnover: 'Annual turnover ₹12 Lakhs - ₹20 Crores',
+                validity: '1-5 years',
+                price: '₹4,999'
+            },
+            central: {
+                name: 'FSSAI Central License',
+                turnover: 'Annual turnover > ₹20 Crores or Importers/Exporters',
+                validity: '1-5 years',
+                price: '₹9,999'
+            }
+        },
         benefits: [
-            'Legal authorization to operate food business',
-            'Builds customer trust and credibility',
-            'Mandatory for food-related businesses',
-            'Helps expand business nationwide',
-            'Required for e-commerce food sales',
-            'International business opportunities',
-            'Prevents legal penalties',
-            'Quality assurance certification'
+            'Legal Authorization - Mandatory to operate any food business in India',
+            'Customer Trust - Builds credibility and confidence among customers',
+            'Business Expansion - Required for selling on e-commerce platforms',
+            'International Opportunities - Essential for food import/export',
+            'Avoid Penalties - Prevents legal action and heavy fines',
+            'Quality Assurance - Ensures food safety standards compliance',
+            'Brand Recognition - FSSAI logo enhances brand value',
+            'Nationwide Operations - Expand business across India'
+        ],
+        whoNeedsIt: [
+            'Food manufacturers and processors',
+            'Restaurants, cafes, and cloud kitchens',
+            'Food traders and distributors',
+            'Online food delivery platforms',
+            'Home-based food businesses',
+            'Food importers and exporters',
+            'Catering services',
+            'Food storage and warehousing'
         ],
         documents: [
             'Form B (for registration/license)',
-            'Photo ID and address proof of proprietor',
-            'Business incorporation certificate',
+            'Photo ID and address proof of proprietor/partners/directors',
+            'Business incorporation certificate (for companies/LLPs)',
             'List of food products manufactured/sold',
             'Food safety management plan',
-            'Source of water supply proof',
-            'Layout plan of processing unit',
-            'NOC from municipality/local body'
+            'Source of water supply proof (water test report)',
+            'Layout plan of processing unit with dimensions',
+            'NOC from municipality/local body',
+            'Rent agreement or ownership documents',
+            'List of equipment and machinery'
         ],
         process: [
-            'Determine FSSAI type (Basic/State/Central)',
-            'Fill application form online',
-            'Upload all required documents',
-            'Pay the registration/license fee',
-            'Inspection by food safety officer (if required)',
-            'Approval and certificate issuance',
-            'Display FSSAI number on products'
+            'Determine FSSAI Type - Choose between Basic Registration, State License, or Central License based on turnover',
+            'Document Preparation - Gather all required documents and prepare food safety plan',
+            'Online Application - Fill Form B on FSSAI portal with business details',
+            'Document Upload - Submit all supporting documents online',
+            'Fee Payment - Pay the prescribed registration/license fee',
+            'Inspection - Food safety officer inspection (if required for State/Central license)',
+            'Approval - FSSAI reviews application and grants certificate',
+            'Display License - Print and display FSSAI number on products and premises'
         ],
         timeline: '15-60 days (depending on license type)',
         faqs: [
             {
                 question: 'What is the difference between FSSAI Registration and License?',
-                answer: 'Registration is for small businesses with turnover < ₹12 lakhs. State License is for turnover ₹12 lakhs - ₹20 Cr. Central License is for turnover > ₹20 Cr or for importers/exporters.'
+                answer: 'FSSAI Basic Registration is for small businesses with turnover < ₹12 lakhs. State License is for turnover between ₹12 lakhs - ₹20 Crores. Central License is for turnover > ₹20 Crores or for importers/exporters.'
             },
             {
                 question: 'Is FSSAI mandatory for home-based food businesses?',
-                answer: 'Yes, even home-based food businesses selling through online platforms need at least FSSAI Basic Registration.'
+                answer: 'Yes, even home-based food businesses selling through online platforms or directly to customers need at least FSSAI Basic Registration.'
+            },
+            {
+                question: 'How long does FSSAI registration take?',
+                answer: 'Basic Registration takes 15-20 days. State License takes 30-45 days. Central License can take 45-60 days depending on inspection requirements.'
+            },
+            {
+                question: 'What is the validity of FSSAI license?',
+                answer: 'FSSAI license can be obtained for 1 to 5 years. You can choose the validity period while applying and pay fees accordingly.'
+            },
+            {
+                question: 'Can I sell on Swiggy/Zomato without FSSAI?',
+                answer: 'No, FSSAI registration is mandatory to list your restaurant or cloud kitchen on any food delivery platform like Swiggy, Zomato, or Uber Eats.'
+            },
+            {
+                question: 'What is the penalty for operating without FSSAI?',
+                answer: 'Operating without FSSAI license can attract a penalty up to ₹5 lakhs and/or imprisonment up to 6 months. The food business can also be shut down.'
+            },
+            {
+                question: 'Do I need separate FSSAI for multiple outlets?',
+                answer: 'Yes, you need separate FSSAI registration/license for each manufacturing unit or outlet at different locations.'
             }
         ]
     },
