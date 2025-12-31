@@ -58,6 +58,19 @@ function App() {
           <Route path="/professional-tax-reg" element={<ServicePage service="Professional Tax Registration" />} />
           <Route path="/trademark" element={<ServicePage service="Trademark Registration" />} />
           <Route path="/iso" element={<ServicePage service="ISO 9001-2015" />} />
+
+          {/* ISO Routes */}
+          <Route path="/iso-9001" element={<ServicePage service="ISO 9001:2015" />} />
+          <Route path="/iso-14001" element={<ServicePage service="ISO 14001:2015" />} />
+          <Route path="/iso-45001" element={<ServicePage service="ISO 45001:2018" />} />
+          <Route path="/iso-27001" element={<ServicePage service="ISO 27001:2013" />} />
+          <Route path="/iso-22000" element={<ServicePage service="ISO 22000:2018" />} />
+          <Route path="/fssc-22000" element={<ServicePage service="FSSC 22000" />} />
+          <Route path="/iso-13485" element={<ServicePage service="ISO 13485:2016" />} />
+          <Route path="/iatf-16949" element={<ServicePage service="IATF 16949:2016" />} />
+          <Route path="/ce-marking" element={<ServicePage service="CE Marking" />} />
+          <Route path="/rohs" element={<ServicePage service="ROHS Compliance" />} />
+          <Route path="/halal" element={<ServicePage service="Halal Certification" />} />
         </Routes>
         <BackToTop />
       </div>

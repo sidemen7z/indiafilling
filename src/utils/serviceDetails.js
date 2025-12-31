@@ -174,101 +174,103 @@ export const serviceDetails = {
     },
 
     'Private Limited Company': {
-        description: `A Private Limited Company is the most preferred business structure for startups and growing businesses in India. Get incorporated in 14-21 days with complete expert assistance. It offers limited liability, separate legal entity status, and perpetual succession. This structure is ideal for businesses looking to raise venture capital funding and scale operations.`,
+        description: `Private limited company registration in India provides limited liability, legal independence, and access to tax benefits. Governed by the Companies Act, 2013, it requires a DSC, DIN, and documents like ID and address proof. The SPICe+ form enables combined application for name approval, incorporation, PAN, TAN, and GST. Once approved by the RoC, you receive a Certificate of Incorporation, allowing the company to operate legally, own assets, and sign contracts. We streamline the entire process by providing comprehensive end-to-end support for private limited company registration, legal documentation, and regulatory compliance.`,
         pricing: {
             standard: '₹1,499 + Govt. Fee',
             original: '₹2,999',
-            timeline: '14-21 days',
+            timeline: '10-15 days',
             includes: [
                 'Expert assisted process',
-                'Company name filing (filed in 2-3 days)',
-                'DSC (Digital Signature Certificate) for 2 Directors (in 3-4 days)',
-                'SPICe+ form filing (in 10 days)',
-                'Certificate of Incorporation (issued in 14-21 days)',
+                'Name Approval through SPICe+ Part A',
+                'DSC (Digital Signature Certificate) for 2 Directors',
+                'DIN (Director Identification Number)',
+                'MoA and AoA Drafting',
+                'Share certificates issuance',
                 'Company PAN + TAN',
-                'DIN (Director Identification Number) for directors',
-                'Welcome Kit (Post-incorporation compliance checklist)'
+                'Certificate of Incorporation'
             ]
         },
         benefits: [
             'Limited Liability - Personal assets of shareholders are protected',
             'Legal Independence - The company is a separate legal person in the eyes of the law',
-            'Tax Benefits - Access to various tax deductions and business expense claims',
+            'Fundraising - Easy to raise capital from venture capitalists and angel investors',
             'Perpetual Succession - The company continues to exist even if owners change',
-            'Easy to raise funding from investors and VCs',
-            'Higher credibility and brand value',
-            'Professional business structure',
-            'Easy transfer of ownership',
-            'Ability to attract and retain talent with ESOPs'
+            'Tax Benefits - Access to various tax deductions and business expense claims',
+            'Credibility - Higher brand value and trust among customers and vendors',
+            'ESOPs - Ability to attract top talent by offering stock options'
         ],
         documentsRequired: {
             indianNationals: [
-                'PAN Card (mandatory)',
-                'Identity Proof (Aadhar/Passport/Voter ID/Driving License)',
-                'Recent Utility Bill or Bank Statement (< 2 months)'
+                'PAN Card (mandatory) for all directors/shareholders',
+                'Identity Proof: Passport, Aadhar Card, Voter ID, or Driver’s License',
+                'Address Proof: Recent Utility Bills or Bank Statements (not older than 2 months)',
+                'Passport-size photographs'
             ],
             foreignNationals: [
                 'Passport (mandatory)',
-                'Address Proof (DL/Bank Statement/Residence Card)'
+                'Address Proof: Driver’s License, Bank Statement, or Residence Card (notarized/apostilled)',
+                'Passport-size photographs'
             ],
             registeredOffice: [
-                'Utility Bill (< 30 days)',
-                'Rent Agreement or NOC from the property owner'
+                'Recent Electricity Bill or Property Tax Receipt (within 30 days)',
+                'Rent Agreement and No Objection Certificate (NOC) from the property owner'
             ],
             corporateShareholders: [
-                'Board Resolution',
-                'Incorporation Certificate'
+                'Board Resolution authorizing investment',
+                'Incorporation Certificate of the investing company'
             ]
         },
+        // Fallback flat list
         documents: [
-            'PAN Cards of all directors and shareholders',
-            'Aadhaar/Passport of directors',
-            'Address proof of registered office',
-            'Rent agreement or ownership documents',
-            'NOC from property owner',
-            'Digital Signature Certificate (DSC)',
-            'Directors and shareholders photographs',
-            'Bank statements of directors'
+            'PAN Card and Aadhar Card of directors',
+            'Passport-size photos',
+            'Address proof of business premises (Rent Agreement/NOC/Utility Bill)',
+            'DSC for all directors',
+            'Bank statements'
         ],
         process: [
-            'Obtain DSC - All directors must obtain a valid Digital Signature Certificate',
-            'Apply for DIN - Directors need a unique identification number from the MCA',
-            'Name Approval - Reserve a unique company name via SPICe+ Part A',
-            'Documentation - Gather identity/address proofs and office location proofs',
-            'Filing SPICe+ - Submit Part B, AGILE-PRO, eMOA, and eAOA for incorporation',
-            'PAN/TAN/GST - Simultaneous application during the incorporation process',
-            'RoC Verification - The Registrar of Companies reviews and issues the Certificate of Incorporation',
-            'Post-Registration - Open bank account, issue shares, and maintain compliance'
+            'Step 1: Obtain Digital Signature Certificate (DSC) - Required for all proposed directors for electronic signing.',
+            'Step 2: Apply for Director Identification Number (DIN) - Mandatory unique number for each director.',
+            'Step 3: Name Approval - Submit unique names via SPICe+ Part A for MCA approval.',
+            'Step 4: Prepare Documents - Draft MoA, AoA, and gather ID/Address proofs.',
+            'Step 5: File SPICe+ Part B - Complete incorporation filing with AGILE-PRO, eMOA, and eAOA.',
+            'Step 6: PAN, TAN & GST - Auto-generated applications during the incorporation process.',
+            'Step 7: Incorporation Certificate - RoC issues the Certificate of Incorporation (CIN) upon approval.',
+            'Step 8: Post Compliance - Open bank account, issue share certificates, and commence business.'
         ],
-        timeline: '14-21 working days',
+        timeline: '10-15 working days',
         faqs: [
             {
-                question: 'What is a Private Limited Company?',
-                answer: 'A Private Limited Company is a privately held entity with up to 200 shareholders, offering limited liability protection and separate legal status. It\'s the most popular structure for startups and growing businesses.'
+                question: 'What is private limited company registration?',
+                answer: 'Private limited company registration is a process that legally registers a business, offering limited liability, distinct identity, and capital-raising ability. Governed by the Companies Act, 2013, it is apt for startups and growing businesses.'
             },
             {
-                question: 'How much does it cost to register a Private Limited Company?',
-                answer: 'Government fees range from ₹1,000–₹2,000 depending on authorized capital. Including professional fees, the total cost typically ranges between ₹6,000–₹15,000. Our standard package starts at ₹1,499 + Govt fees.'
+                question: 'How to register as a private limited company?',
+                answer: 'To register, you need to obtain DSC and DIN for directors, apply for name approval, draft MoA/AoA, and file the SPICe+ form on the MCA portal with required documents.'
             },
             {
-                question: 'What is the minimum capital required?',
-                answer: 'There is no minimum capital requirement for a Private Limited Company. You can start with any amount, even ₹1.'
+                question: 'Who is eligible for Pvt Ltd company?',
+                answer: 'Any individual or corporate entity can register. You need a minimum of two directors (one Indian resident) and two shareholders.'
             },
             {
-                question: 'How many directors and shareholders are required?',
-                answer: 'A Private Limited Company requires a minimum of 2 directors and 2 shareholders (can be the same persons). Maximum 200 shareholders are allowed.'
+                question: 'What is the minimum capital requirement?',
+                answer: 'There is no minimum paid-up capital requirement for a Private Limited Company. You can start with as little as ₹1.'
             },
             {
-                question: 'Is a DSC mandatory for company registration?',
-                answer: 'Yes, Class III Digital Signature Certificates are required for all proposed directors to sign electronic forms during the incorporation process.'
+                question: 'Can a Private Limited Company operate multiple businesses?',
+                answer: 'Yes, provided the Memorandum of Association (MoA) mentions the main objects of all diverse businesses you intend to undertake.'
             },
             {
-                question: 'Can a salaried person be a director?',
-                answer: 'Yes, a salaried person can be a director unless their employment contract specifically restricts them from taking up directorship in other companies.'
+                question: 'How long does it take to register?',
+                answer: 'The process typically takes 10 to 15 working days, subject to government processing time and document correctness.'
             },
             {
                 question: 'What is the SPICe+ form?',
-                answer: 'SPICe+ is a consolidated form that combines name approval, incorporation, DIN allotment, PAN, TAN, and other statutory registrations into a single application, making the process faster and simpler.'
+                answer: 'SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus) is an integrated web form offering 10 services (Name, DIN, Incorporation, PAN, TAN, GST, etc.) in a single application.'
+            },
+            {
+                question: 'What Documents are required?',
+                answer: 'Key documents include PAN and ID proof of directors, address proof of registered office (utility bill/rent agreement), and photographs. Foreign nationals need apostilled documents.'
             }
         ]
     },
@@ -818,6 +820,121 @@ export const serviceDetails = {
                 answer: 'Yes, IEC can be obtained for proprietorship, partnership, LLP, and company. For proprietorship, it\'s issued in the name of the proprietor with firm name.'
             }
         ]
+    },
+
+    // ISO Standards & Certifications
+    'ISO 9001:2015': {
+        description: `ISO 9001:2015 (Quality Management System) is the world’s leading quality management standard, applicable to any organization to help meet statutory and regulatory requirements and achieve excellence in customer service. It focuses on continuous improvement and customer satisfaction.`,
+        benefits: [
+            'Improved customer satisfaction and loyalty',
+            'Consistent product/service quality',
+            'Operational efficiency and cost reduction',
+            'International recognition and credibility',
+            'Better risk management',
+            'Employee engagement and motivation',
+            'Compliance with legal requirements'
+        ],
+        documents: [
+            'Business Registration Proof',
+            'Scope of Activity',
+            'Quality Manual (if applicable)',
+            'Standard Operating Procedures (SOPs)',
+            'Internal Audit Reports',
+            'Management Review Minutes'
+        ],
+        process: [
+            'Gap Analysis',
+            'Documentation and Implementation',
+            'Internal Audit',
+            'Management Review',
+            'Certification Audit (Stage 1 & Stage 2)',
+            'Issuance of ISO 9001 Certificate'
+        ],
+        timeline: '15-30 days',
+        faqs: [
+            {
+                question: "What is ISO 9001 and why is it important?",
+                answer: "ISO 9001 is a globally recognized standard for quality management. It helps businesses ensure they meet customer needs and improve processes continuously."
+            }
+        ]
+    },
+    'ISO 14001:2015': {
+        description: `ISO 14001:2015 (Environmental Management System) provides a systematic framework to manage immediate and long-term environmental impacts of products, services, and processes. It helps organizations improve their environmental performance through more efficient use of resources and reduction of waste.`,
+        benefits: [
+            'Reduced environmental footprint',
+            'Cost savings through energy/waste reduction',
+            'Compliance with environmental laws',
+            'Improved corporate image',
+            'New business opportunities with green clients'
+        ],
+        documents: ['Environmental Policy', 'Aspect-Impact Analysis', 'Legal Register', 'Emergency Preparedness Plan'],
+        process: ['Environmental Review', 'System Design', 'Implementation', 'Internal Audit', 'External Certification Audit'],
+        timeline: '20-45 days',
+        faqs: [{ question: "Is ISO 14001 mandatory?", answer: "It is voluntary but increasingly required by clients and regulators for demonstrating environmental responsibility." }]
+    },
+    'ISO 45001:2018': {
+        description: `ISO 45001:2018 (Occupational Health & Safety Management System) focuses on improving employee safety, reducing workplace risks, and creating better, safer working conditions. It is the first global standard for OHS.`,
+        benefits: ['Reduced workplace incidents', 'Lower insurance premiums', 'Enhanced employee safety culture', 'Legal compliance'],
+        documents: ['OHS Policy', 'Hazard Identification & Risk Assessment', 'Incident Investigation Records'],
+        process: ['Gap Analysis', 'Risk Assessment', 'Control Implementation', 'Audit', 'Certification'],
+        timeline: '20-45 days',
+        faqs: [{ question: "Does it replace OHSAS 18001?", answer: "Yes, ISO 45001 has replaced OHSAS 18001 as the global standard for occupational health and safety." }]
+    },
+    'ISO 27001:2013': {
+        description: `ISO 27001:2013 (Information Security Management System) is the gold standard for information security. It helps organizations protect their information assets (data) and manage the security of assets entrusted to them by third parties.`,
+        benefits: ['Protection of sensitive data', 'Compliance with GDPR/Data laws', 'Customer trust in data handling', 'Risk management'],
+        documents: ['ISMS Policy', 'Statement of Applicability (SoA)', 'Risk Treatment Plan', 'Asset Register'],
+        process: ['Scope Definition', 'Risk Assessment', 'Control implementation', 'Internal Audit', 'Certification Audit'],
+        timeline: '30-60 days',
+        faqs: [{ question: "Is it suitable for small businesses?", answer: "Yes, ISO 27001 is scalable and critical for any business handling sensitive customer data." }]
+    },
+    'ISO 22000:2018': {
+        description: `ISO 22000:2018 (Food Safety Management Systems) maps out what an organization needs to do to demonstrate its ability to control food safety hazards in order to ensure that food is safe. It applies to any organization in the food chain.`,
+        benefits: ['Ensured food safety', 'Global market access', 'Compliance with HACCP principles', 'Reduced foodborne risks'],
+        documents: ['FSMS Manual', 'HACCP Plan', 'Prerequisite Programs (PRPs)', 'Traceability Records'],
+        process: ['HACCP Study', 'System Implementation', 'Internal Audit', 'Stage 1 & 2 Audits'],
+        timeline: '30-45 days',
+        faqs: [{ question: "How is it different from FSSAI?", answer: "FSSAI is a mandatory Indian license, while ISO 22000 is an international voluntary standard for food safety management systems." }]
+    },
+    'FSSC 22000': {
+        description: `FSSC 22000 offers a robust, ISO-based certification scheme for the audit and certification of Food Safety Management Systems. It is recognized by the Global Food Safety Initiative (GFSI).`,
+        benefits: ['GFSI Recognition', 'Accepted by global retailers', 'Comprehensive food safety framework'],
+        documents: ['ISO 22000 docs', 'Sector specific PRPs', 'FSSC specific requirements'],
+        process: ['System Development', 'Implementation', 'Certification Audit'],
+        timeline: '45-60 days',
+        faqs: [{ question: "Is FSSC 22000 better than ISO 22000?", answer: "FSSC 22000 includes ISO 22000 plus additional requirements, making it GFSI recognized and preferred by major global retailers." }]
+    },
+    'ISO 13485:2016': {
+        description: `ISO 13485:2016 (Medical Devices QMS) specifies requirements for a quality management system where an organization needs to demonstrate its ability to provide medical devices and related services that consistently meet customer and applicable regulatory requirements.`,
+        benefits: ['Regulatory compliance for medical devices', 'Risk management in product lifecycle', 'Enhanced product safety'],
+        documents: ['Quality Manual', 'Device Master File', 'Risk Management File (ISO 14971)'],
+        process: ['QMS Setup', 'Risk Management', 'Internal Audit', 'Certification'],
+        timeline: '45-90 days',
+        faqs: [{ question: "Is it mandatory for medical device manufacturers?", answer: "It is often a regulatory requirement or effectively mandatory for market access in many jurisdictions." }]
+    },
+    'IATF 16949:2016': {
+        description: `IATF 16949:2016 is the global technical specification and quality management standard for the automotive industry. It emphasizes defect prevention and contribution to the reduction of variation and waste in the automotive supply chain.`,
+        benefits: ['Automotive supply chain entry', 'Defect prevention', 'Continual improvement'],
+        documents: ['Quality Manual', 'Control Plans', 'FMEA', 'MSA Studies'],
+        process: ['Gap Analysis', 'Core Tools Implementation', 'Full Cycle Audit', 'Certification'],
+        timeline: '3-6 months',
+        faqs: [{ question: "Can I get IATF without ISO 9001?", answer: "IATF 16949 is implemented in conjunction with ISO 9001, not as a standalone standard." }]
+    },
+    'ROHS Compliance': {
+        description: 'RoHS (Restriction of Hazardous Substances) compliance ensures that electrical and electronic products do not contain specific hazardous materials above agreed levels.',
+        benefits: ['Market access to EU', 'Environmental responsibility', 'Safer products'],
+        documents: ['Bill of Materials', 'Test Reports', 'Declaration of Conformity'],
+        process: ['Product Assessment', 'Testing', 'Documentation', 'Compliance Declaration'],
+        timeline: '2-4 weeks',
+        faqs: []
+    },
+    'CE Marking': {
+        description: 'CE Marking indicates conformity with health, safety, and environmental protection standards for products sold within the European Economic Area (EEA).',
+        benefits: ['Access to European market', 'Product safety assurance', 'Consumer confidence'],
+        documents: ['Technical File', 'Risk Assessment', 'Test Reports', 'EU Declaration of Conformity'],
+        process: ['Identify Directives', 'Conformity Assessment', 'Technical Documentation', 'Affix CE Mark'],
+        timeline: '4-8 weeks',
+        faqs: []
     },
 
     'Trade License': {

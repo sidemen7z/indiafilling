@@ -196,75 +196,148 @@
   transform: rotate(180deg);
 }
 
-/* Dropdown Menu */
+/* Dropdown Menu - Mega Menu Split Layout */
 .dropdownMenu {
   position: absolute;
   top: 100%;
   left: 0;
   background: var(--white);
-  min-width: 280px;
-  box-shadow: var(--shadow-xl);
+  min-width: 650px;
+  /* Wider for split layout */
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.15);
   border-radius: 12px;
-  padding: 12px 0;
-  margin-top: 12px;
+  padding: 0;
+  /* Removing padding to allow split layout to fill */
+  margin-top: 15px;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(-15px) scale(0.95);
-  transition: var(--transition-smooth);
+  transform: translateY(10px);
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
   z-index: 100;
-  border: 1px solid var(--border-light);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  display: flex;
+  /* Flex layout for Side Drawer */
   overflow: hidden;
+}
+
+/* Modifiers */
+.navItem:hover .dropdownMenu {
+  width: max-content;
+  max-width: 90vw;
 }
 
 .dropdownMenu::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: var(--gradient-accent);
+  top: -6px;
+  left: 30px;
+  width: 12px;
+  height: 12px;
+  background: var(--light-grey);
+  /* Match sidebar bg */
+  transform: rotate(45deg);
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  border-left: 1px solid rgba(0, 0, 0, 0.04);
+  z-index: 101;
 }
 
 .dropdownMenu.show {
   opacity: 1;
   visibility: visible;
-  transform: translateY(0) scale(1);
+  transform: translateY(0);
+}
+
+/* sidebar (Left Panel) */
+.dropdownSidebar {
+  width: 260px;
+  background: #f8fafc;
+  /* Light gray background */
+  border-right: 1px solid #e2e8f0;
+  padding: 20px 0;
+  flex-shrink: 0;
+}
+
+.sidebarItem {
+  padding: 12px 24px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.sidebarItem:hover,
+.sidebarItem.active {
+  background: #ffffff;
+  color: var(--accent-blue);
+  box-shadow: inset 4px 0 0 var(--accent-blue);
+  /* Left accent border */
+}
+
+/* Content Area (Right Panel) */
+.dropdownContentArea {
+  flex: 1;
+  padding: 24px 30px;
+  background: #ffffff;
+  min-height: 350px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  align-content: start;
+}
+
+.dropdownHeader {
+  display: block;
+  /* Show header in mobile if needed, but normally hidden in desktop sidebar mode */
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--accent-orange);
+  width: fit-content;
 }
 
 .dropdownItem {
-  display: block;
-  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
   color: var(--text-dark);
   text-decoration: none;
-  transition: var(--transition);
+  transition: all 0.2s ease;
   font-size: 14px;
   font-weight: 500;
-  position: relative;
-  overflow: hidden;
-}
-
-.dropdownItem::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 100%;
-  width: 4px;
-  background: var(--gradient-accent);
-  transform: scaleY(0);
-  transition: var(--transition);
-}
-
-.dropdownItem:hover::before {
-  transform: scaleY(1);
+  border-radius: 8px;
+  border: 1px solid transparent;
 }
 
 .dropdownItem:hover {
-  background: linear-gradient(90deg, rgba(37, 99, 235, 0.1) 0%, transparent 100%);
+  background: #f1f5f9;
   color: var(--accent-blue);
-  padding-left: 32px;
-  font-weight: 600;
+  border-color: #e2e8f0;
+  transform: translateX(4px);
+}
+
+.dropdownItem i {
+  font-size: 16px;
+  color: var(--accent-teal);
+  opacity: 0.8;
+  transition: var(--transition);
+  width: 20px;
+  text-align: center;
+}
+
+.dropdownItem:hover i {
+  opacity: 1;
+  transform: scale(1.1);
 }
 
 /* Mobile Menu Toggle */
@@ -442,15 +515,94 @@
   .navItem:hover .dropdownMenu {
     opacity: 1 !important;
     visibility: visible !important;
-    display: block !important;
+    display: flex !important;
     pointer-events: auto !important;
   }
 
+  /* Standard positioning for left-aligned */
   .dropdownMenu {
     position: absolute !important;
-    width: auto !important;
-    min-width: 280px !important;
+    width: max-content !important;
+    min-width: 650px !important;
     max-height: none !important;
+    flex-direction: row !important;
+    left: 0;
+  }
+
+  /* Right-align the LAST 2 dropdowns to prevent clipping */
+  .navItem:nth-last-child(-n+2) .dropdownMenu {
+    right: 0;
+    left: auto;
+  }
+
+  .navItem:nth-last-child(-n+2) .dropdownMenu::before {
+    right: 30px;
+    left: auto;
+  }
+}
+
+/* Ensure icons are always on the left */
+.dropdownItem {
+  justify-content: flex-start;
+  /* Force left align */
+  gap: 12px;
+  /* Maintain gap */
+}
+
+/* Mobile specific overrides for Side Drawer components */
+@media (max-width: 991px) {
+  .dropdownMenu {
+    flex-direction: column !important;
+    /* Stack vertical on mobile */
+    min-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .dropdownSidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    /* Horizontal scroll for tabs */
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0;
+  }
+
+  .sidebarItem {
+    padding: 10px 15px;
+    flex-shrink: 0;
+    /* Prevent shrinking */
+    white-space: nowrap;
+    font-size: 13px;
+    border-bottom: 2px solid transparent;
+  }
+
+  .sidebarItem.active {
+    background: transparent;
+    box-shadow: none;
+    color: var(--accent-blue);
+    border-bottom-color: var(--accent-blue);
+  }
+
+  .sidebarItem i {
+    display: none;
+    /* Hide arrow on mobile tabs */
+  }
+
+  .dropdownContentArea {
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+    /* Single column links on mobile */
+    gap: 10px;
+  }
+
+  .dropdownMenu.show {
+    max-height: 500px;
+    /* Allow scrolling */
   }
 }
 
