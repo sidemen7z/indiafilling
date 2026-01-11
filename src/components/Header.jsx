@@ -145,12 +145,13 @@ const Header = () => {
           <div className={styles.navbarContent}>
             <Link to="/" className={styles.navbarLogo}>
               <img
-                src="/img/logo.png"
-                alt="Inamdar & Co."
+                src="/img/newlogo.png"
+                alt="India Dream Filings"
                 onError={(e) => {
                   e.target.style.display = 'none';
                 }}
               />
+              <span className={styles.brandName}>India Dream Filings</span>
             </Link>
 
             <button

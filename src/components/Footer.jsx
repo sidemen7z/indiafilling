@@ -179,7 +179,7 @@ const Footer = () => {
           <div className={styles.copyrightContent}>
             <p>
               <i className="fas fa-copyright"></i>
-              inamdarco.in, All right reserved.
+              India Dream Filings, All rights reserved.
             </p>
             <p>
               Designed by{' '}
@@ -190,7 +190,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
+    </footer >
   );
 };
 

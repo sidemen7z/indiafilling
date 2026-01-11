@@ -25,7 +25,7 @@ const WhyChooseUs = () => {
     <section className={styles.whyChooseUs}>
       <div className="container">
         <div className={styles.sectionHeader}>
-          <h4 className={styles.sectionLabel}>Why Choose Inamdarco</h4>
+          <h4 className={styles.sectionLabel}>Why Choose India Dream Filings</h4>
         </div>
         <div className={styles.benefitsGrid}>
           {benefits.map((benefit, index) => (

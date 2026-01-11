@@ -49,7 +49,7 @@ const Features = () => {
     <section id="services" className={styles.features}>
       <div className="container">
         <div className={styles.sectionHeader}>
-          <h4 className={styles.sectionLabel}>Why Choose Inamdarco?</h4>
+          <h4 className={styles.sectionLabel}>Why Choose India Dream Filings?</h4>
           <h2 className={styles.sectionTitle}>Secure Transaction Platform</h2>
         </div>
         <div className={styles.featuresGrid}>

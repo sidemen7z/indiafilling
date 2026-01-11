@@ -108,7 +108,7 @@ const AdminDashboard = () => {
       <header className={styles.header}>
         <div className={styles.headerContent}>
           <div className={styles.logo}>
-            <h1>Inamdar & Co.</h1>
+            <h1>India Dream Filings</h1>
             <span>Admin Dashboard</span>
           </div>
           <div className={styles.headerActions}>
