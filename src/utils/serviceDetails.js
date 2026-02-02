@@ -1613,6 +1613,326 @@ export const serviceDetails = {
         documents: [],
         process: [],
         faqs: []
+    },
+
+    // ===== NEW SERVICES (Placeholders - Content to be scraped later) =====
+
+    // Business Setup - New
+    'Public Limited Company': {
+        description: 'A Public Limited Company is a type of company that offers shares to the general public and has limited liability. It is ideal for large businesses looking to raise capital from the public.',
+        benefits: ['Ability to raise capital from public', 'Limited liability protection', 'Perpetual succession', 'Greater credibility', 'Easy transfer of ownership'],
+        documents: ['PAN Card of Directors', 'Aadhaar Card of Directors', 'Address Proof', 'Passport Photos', 'Registered Office Proof'],
+        process: ['Name Approval', 'DSC & DIN', 'Draft MOA & AOA', 'File SPICe+ Form', 'Certificate of Incorporation'],
+        timeline: '15-20 working days',
+        faqs: []
+    },
+    'Nidhi Company': {
+        description: 'Nidhi Company is a type of NBFC that promotes thrift and savings among its members. It accepts deposits and lends only to its members.',
+        benefits: ['Easy to form', 'Low regulatory compliance', 'Members-only operations', 'Promotes savings', 'Limited liability'],
+        documents: ['Minimum 7 members required', 'PAN & Aadhaar of Directors', 'Address Proof', 'Registered Office Proof'],
+        process: ['Name Approval', 'DSC & DIN', 'File SPICe+ Form', 'Obtain CoI', 'Apply for Nidhi Status'],
+        timeline: '20-30 working days',
+        faqs: []
+    },
+    'Producer Company': {
+        description: 'Producer Company is a body corporate for farmer producers to collectively process, market, and sell their produce.',
+        benefits: ['Collective bargaining power', 'Access to markets', 'Limited liability', 'Better prices for produce', 'Government subsidies'],
+        documents: ['Minimum 10 producers', 'PAN & Aadhaar', 'Land ownership documents', 'Address Proof'],
+        process: ['Name Approval', 'DSC & DIN', 'Draft MOA & AOA', 'File Registration', 'Obtain Certificate'],
+        timeline: '15-20 working days',
+        faqs: []
+    },
+
+    // Tax & Compliance - New
+    'GST Amendment': {
+        description: 'GST Amendment service helps you modify your GST registration details including business name, address, partners, or other particulars.',
+        benefits: ['Update business details', 'Change principal place', 'Add/remove partners', 'Modify bank details'],
+        documents: ['GST Certificate', 'Supporting documents for changes', 'Authorization letter'],
+        process: ['Login to GST Portal', 'File Amendment Application', 'Upload Documents', 'Verification', 'Approval'],
+        timeline: '7-15 working days',
+        faqs: []
+    },
+    'GST Notice Response': {
+        description: 'Professional assistance to respond to GST notices and handle scrutiny, audits, and assessments by GST authorities.',
+        benefits: ['Expert guidance', 'Timely response', 'Proper documentation', 'Penalty minimization', 'Compliance restoration'],
+        documents: ['GST Notice received', 'GST Returns', 'Related invoices', 'Bank statements'],
+        process: ['Notice Analysis', 'Document Collection', 'Draft Response', 'File Reply', 'Follow-up'],
+        timeline: 'As per notice deadline',
+        faqs: []
+    },
+    'Business Tax Filing': {
+        description: 'Complete income tax filing service for businesses including computation of income, deductions, and timely filing of returns.',
+        benefits: ['Accurate computation', 'Maximum deductions', 'Timely filing', 'Audit support', 'Compliance assurance'],
+        documents: ['Financial Statements', 'Bank Statements', 'GST Returns', 'TDS Certificates'],
+        process: ['Document Collection', 'Income Computation', 'Tax Calculation', 'Return Filing', 'Acknowledgment'],
+        timeline: '5-7 working days',
+        faqs: []
+    },
+    'TAN Registration': {
+        description: 'Tax Deduction Account Number (TAN) is mandatory for entities responsible for deducting or collecting tax at source.',
+        benefits: ['Legal compliance', 'Required for TDS/TCS', 'Easy online process', 'Quick allotment'],
+        documents: ['PAN of Entity', 'Address Proof', 'Identity Proof of Applicant'],
+        process: ['Fill Form 49B', 'Submit Application', 'Verification', 'TAN Allotment'],
+        timeline: '7-10 working days',
+        faqs: []
+    },
+
+    // Labour Compliance - New
+    'EPF Registration': {
+        description: 'Employees Provident Fund (EPF) registration is mandatory for establishments with 20+ employees. It provides retirement benefits to employees.',
+        benefits: ['Employee welfare', 'Tax benefits', 'Retirement security', 'Government compliance', 'Loan facility for employees'],
+        documents: ['Company Registration', 'PAN & TAN', 'Address Proof', 'Employee Details', 'Bank Details'],
+        process: ['Online Registration', 'Document Upload', 'Verification', 'PF Code Allotment'],
+        timeline: '7-10 working days',
+        faqs: []
+    },
+    'ESI Registration': {
+        description: 'Employees State Insurance (ESI) provides medical, sickness, maternity, and other benefits to employees earning up to ₹21,000/month.',
+        benefits: ['Medical benefits', 'Sickness benefits', 'Maternity benefits', 'Disability benefits', 'Dependents benefits'],
+        documents: ['Company Registration', 'PAN', 'Employee Details', 'Bank Details', 'Address Proof'],
+        process: ['Online Registration', 'Document Upload', 'Verification', 'ESI Code Allotment'],
+        timeline: '7-10 working days',
+        faqs: []
+    },
+    'Shops & Establishment': {
+        description: 'Shops & Establishment Act registration is mandatory for all commercial establishments to regulate working conditions.',
+        benefits: ['Legal recognition', 'Employee protection', 'Working hours regulation', 'Leave entitlements'],
+        documents: ['PAN & Aadhaar', 'Rent Agreement', 'Address Proof', 'Employee Count'],
+        process: ['Application Filing', 'Document Verification', 'Inspection (if required)', 'Certificate Issuance'],
+        timeline: '7-15 working days',
+        faqs: []
+    },
+    'Labour License': {
+        description: 'Labour License is required for establishments engaging contract workers under the Contract Labour Act.',
+        benefits: ['Legal compliance', 'Contract worker management', 'Avoid penalties', 'Smooth operations'],
+        documents: ['Company Registration', 'PAN', 'Contract Details', 'Worker Information'],
+        process: ['Application Filing', 'Document Submission', 'Verification', 'License Issuance'],
+        timeline: '15-30 working days',
+        faqs: []
+    },
+
+    // Licenses & Registrations - New
+    'ICEGATE Registration': {
+        description: 'ICEGATE is the e-commerce portal of Indian Customs for online filing of import/export documents.',
+        benefits: ['Online customs filing', 'Faster clearance', 'Track shipments', 'Digital documentation'],
+        documents: ['IEC Code', 'PAN', 'Digital Signature', 'Business Registration'],
+        process: ['Online Application', 'Document Upload', 'Verification', 'Registration Approval'],
+        timeline: '3-5 working days',
+        faqs: []
+    },
+    'Drug License': {
+        description: 'Drug License is mandatory for manufacturing, selling, or distributing pharmaceutical products in India.',
+        benefits: ['Legal authorization', 'Business credibility', 'Market access', 'Regulatory compliance'],
+        documents: ['Business Registration', 'Pharmacist Certificate', 'Premises Layout', 'Equipment List'],
+        process: ['Application Filing', 'Document Verification', 'Premises Inspection', 'License Issuance'],
+        timeline: '30-60 working days',
+        faqs: []
+    },
+    'Fire License': {
+        description: 'Fire License/NOC is required for commercial establishments to ensure fire safety compliance.',
+        benefits: ['Safety compliance', 'Insurance validity', 'Legal requirement', 'Business continuity'],
+        documents: ['Building Plan', 'Fire Safety Equipment Details', 'Occupancy Certificate'],
+        process: ['Application', 'Document Submission', 'Site Inspection', 'NOC Issuance'],
+        timeline: '15-30 working days',
+        faqs: []
+    },
+    'Barcode Registration': {
+        description: 'Barcode registration with GS1 India provides unique product identification for retail and supply chain management.',
+        benefits: ['Product identification', 'Inventory management', 'Retail compatibility', 'Export readiness'],
+        documents: ['Business Registration', 'PAN', 'Product Details', 'Brand Authorization'],
+        process: ['GS1 Application', 'Payment', 'Verification', 'Barcode Allotment'],
+        timeline: '5-7 working days',
+        faqs: []
+    },
+    'BIS Registration': {
+        description: 'BIS (Bureau of Indian Standards) registration certifies that products meet Indian quality standards.',
+        benefits: ['Quality certification', 'Market access', 'Consumer trust', 'Export compliance'],
+        documents: ['Product Specifications', 'Test Reports', 'Factory License', 'Manufacturing Process'],
+        process: ['Application', 'Factory Audit', 'Product Testing', 'Certificate Issuance'],
+        timeline: '60-90 working days',
+        faqs: []
+    },
+    'APEDA Registration': {
+        description: 'APEDA registration is required for export of agricultural and processed food products from India.',
+        benefits: ['Export authorization', 'Government subsidies', 'Market access', 'Trade facilitation'],
+        documents: ['IEC Code', 'RCMC', 'Business Registration', 'Product Details'],
+        process: ['Online Application', 'Document Upload', 'Verification', 'Registration Certificate'],
+        timeline: '7-10 working days',
+        faqs: []
+    },
+
+    // Trademark & IP - New
+    'Trademark Search': {
+        description: 'Comprehensive trademark search to check availability and avoid conflicts with existing trademarks.',
+        benefits: ['Avoid conflicts', 'Risk assessment', 'Strategic planning', 'Save time and money'],
+        documents: ['Proposed trademark name/logo', 'Class of goods/services'],
+        process: ['Database Search', 'Conflict Analysis', 'Report Generation', 'Recommendations'],
+        timeline: '1-2 working days',
+        faqs: []
+    },
+    'Trademark Objection': {
+        description: 'Professional response to trademark objections raised by the Registrar during examination.',
+        benefits: ['Expert drafting', 'Higher success rate', 'Timely response', 'Legal compliance'],
+        documents: ['Objection Notice', 'Trademark Application', 'Evidence of Use'],
+        process: ['Objection Analysis', 'Draft Response', 'Filing', 'Hearing (if required)'],
+        timeline: '30 days from notice',
+        faqs: []
+    },
+    'Trademark Renewal': {
+        description: 'Renew your trademark registration before expiry to maintain protection and rights.',
+        benefits: ['Continued protection', 'Maintain rights', 'Avoid re-registration', 'Brand security'],
+        documents: ['Trademark Certificate', 'Power of Attorney', 'Identity Proof'],
+        process: ['Application Filing', 'Fee Payment', 'Verification', 'Renewal Certificate'],
+        timeline: '3-6 months before expiry',
+        faqs: []
+    },
+    'Trademark Assignment': {
+        description: 'Transfer trademark ownership from one entity to another through legal assignment.',
+        benefits: ['Legal transfer', 'Rights protection', 'Business continuity', 'Documented ownership'],
+        documents: ['Assignment Deed', 'Trademark Certificate', 'Identity Proofs', 'NOC'],
+        process: ['Draft Agreement', 'File TM-P', 'Verification', 'Updated Records'],
+        timeline: '6-12 months',
+        faqs: []
+    },
+    'Copyright Registration': {
+        description: 'Legal protection for original creative works including literary, artistic, musical, and software works.',
+        benefits: ['Legal ownership', 'Infringement protection', 'Commercial exploitation', 'International protection'],
+        documents: ['Work Copies', 'Creator Details', 'Authorization Letter', 'Identity Proof'],
+        process: ['Application Filing', 'Examination', 'Objections (if any)', 'Registration Certificate'],
+        timeline: '2-3 months',
+        faqs: []
+    },
+    'Patent Registration': {
+        description: 'Protect your inventions with patent registration providing exclusive rights for up to 20 years.',
+        benefits: ['Exclusive rights', 'Commercial monopoly', 'Licensing opportunities', 'Innovation protection'],
+        documents: ['Invention Details', 'Drawings/Diagrams', 'Inventor Details', 'Claims Document'],
+        process: ['Patent Search', 'Application Filing', 'Examination', 'Grant'],
+        timeline: '3-5 years',
+        faqs: []
+    },
+    'Patent Search': {
+        description: 'Comprehensive patent search to assess patentability and identify prior art.',
+        benefits: ['Assess novelty', 'Identify competition', 'Strategic planning', 'Cost savings'],
+        documents: ['Invention description', 'Technical specifications'],
+        process: ['Database Search', 'Prior Art Analysis', 'Report Generation'],
+        timeline: '5-7 working days',
+        faqs: []
+    },
+    'Design Registration': {
+        description: 'Protect the unique visual appearance of your products through design registration.',
+        benefits: ['Visual protection', '10+ years validity', 'Commercial rights', 'Legal remedies'],
+        documents: ['Design Representations', 'Product Details', 'Creator Information'],
+        process: ['Application Filing', 'Examination', 'Publication', 'Registration'],
+        timeline: '6-12 months',
+        faqs: []
+    },
+    'Logo Designing': {
+        description: 'Professional logo design services to create unique brand identity for your business.',
+        benefits: ['Unique identity', 'Professional design', 'Multiple concepts', 'Brand consistency'],
+        documents: ['Brand Brief', 'Preferences', 'Industry Information'],
+        process: ['Brief Discussion', 'Concept Creation', 'Revisions', 'Final Delivery'],
+        timeline: '5-7 working days',
+        faqs: []
+    },
+
+    // ISO & Certifications - New
+    'FSSAI License': {
+        description: 'FSSAI License is required for medium to large food businesses with higher turnover or operations.',
+        benefits: ['Legal authorization', 'Consumer trust', 'Market access', 'Quality assurance'],
+        documents: ['Business Registration', 'Food Safety Plan', 'Premises Details', 'Product List'],
+        process: ['Application Filing', 'Document Verification', 'Inspection', 'License Issuance'],
+        timeline: '30-60 working days',
+        faqs: []
+    },
+
+    // MCA Compliance - New
+    'Company Compliance': {
+        description: 'Annual compliance package for Private Limited Companies including all statutory filings.',
+        benefits: ['Complete compliance', 'Avoid penalties', 'Maintain active status', 'Expert handling'],
+        documents: ['Financial Statements', 'Board Resolutions', 'Director Details', 'ROC Documents'],
+        process: ['Board Meetings', 'AGM', 'AOC-4 Filing', 'MGT-7 Filing'],
+        timeline: 'Annual cycle',
+        faqs: []
+    },
+    'LLP Compliance': {
+        description: 'Annual compliance package for LLPs including Form 11 and Form 8 filings.',
+        benefits: ['Complete compliance', 'Avoid penalties', 'Maintain active status', 'Expert handling'],
+        documents: ['Financial Statements', 'Partner Details', 'Contribution Statement'],
+        process: ['Financial Closure', 'Form 11 Filing', 'Form 8 Filing'],
+        timeline: 'Annual cycle',
+        faqs: []
+    },
+    'OPC Compliance': {
+        description: 'Annual compliance package for One Person Companies with simplified requirements.',
+        benefits: ['Reduced compliance', 'Single director meeting', 'Simplified filings', 'Cost effective'],
+        documents: ['Financial Statements', 'Director Details', 'Bank Statements'],
+        process: ['Financial Closure', 'Board Resolution', 'Annual Filings'],
+        timeline: 'Annual cycle',
+        faqs: []
+    },
+    'Name Change': {
+        description: 'Change your company or LLP name through proper MCA procedure.',
+        benefits: ['Rebranding', 'Legal process', 'Updated documents', 'Fresh start'],
+        documents: ['Board Resolution', 'NOC from Existing Name', 'Proposed Names'],
+        process: ['Name Approval', 'EGM', 'File Forms', 'New Certificate'],
+        timeline: '15-30 working days',
+        faqs: []
+    },
+    'Registered Office Change': {
+        description: 'Change your company registered office address within same state or to different state.',
+        benefits: ['Updated records', 'Legal compliance', 'Business relocation', 'Proper documentation'],
+        documents: ['Board Resolution', 'New Address Proof', 'NOC from Owner'],
+        process: ['Board Meeting', 'File INC-22', 'Certificate Update'],
+        timeline: '7-30 working days',
+        faqs: []
+    },
+    'Director Change': {
+        description: 'Add or remove directors from your company with proper MCA filings.',
+        benefits: ['Board restructuring', 'Legal compliance', 'Updated records', 'Governance'],
+        documents: ['Board Resolution', 'New Director Details', 'Consent Letter', 'DIN'],
+        process: ['Board Meeting', 'File DIR-12', 'Update Records'],
+        timeline: '7-15 working days',
+        faqs: []
+    },
+    'Share Transfer': {
+        description: 'Transfer company shares from one shareholder to another with proper documentation.',
+        benefits: ['Ownership transfer', 'Legal documentation', 'Updated records', 'Valuation'],
+        documents: ['Share Transfer Deed', 'Board Resolution', 'Share Certificates'],
+        process: ['Valuation', 'Transfer Deed', 'Board Approval', 'Register Update'],
+        timeline: '7-15 working days',
+        faqs: []
+    },
+    'DIN eKYC': {
+        description: 'Annual KYC update for Directors to maintain active DIN status.',
+        benefits: ['Maintain DIN', 'Avoid deactivation', 'Compliance', 'Simple process'],
+        documents: ['PAN', 'Aadhaar', 'Mobile & Email'],
+        process: ['Login to MCA', 'Submit DIR-3 KYC', 'OTP Verification'],
+        timeline: 'Before 30th September annually',
+        faqs: []
+    },
+    'INC-20A Filing': {
+        description: 'Declaration of commencement of business within 180 days of incorporation.',
+        benefits: ['Start business operations', 'Avoid penalties', 'Compliance', 'Legal requirement'],
+        documents: ['Bank Subscription Proof', 'Registered Office Verification'],
+        process: ['Verify Subscription', 'File Declaration', 'Certificate'],
+        timeline: 'Within 180 days of incorporation',
+        faqs: []
+    },
+    'LLP Winding Up': {
+        description: 'Close your LLP through voluntary winding up procedure.',
+        benefits: ['Legal closure', 'Liability settlement', 'Partner exit', 'Clear records'],
+        documents: ['Partner Consent', 'Financial Statements', 'NOCs', 'Indemnity Bond'],
+        process: ['Partner Resolution', 'File Form 24', 'Strike Off'],
+        timeline: '3-6 months',
+        faqs: []
+    },
+    'Company Winding Up': {
+        description: 'Close your company through voluntary winding up or strike off procedure.',
+        benefits: ['Legal closure', 'Director relief', 'Asset distribution', 'Clear records'],
+        documents: ['Board Resolution', 'Special Resolution', 'Affidavit', 'NOCs'],
+        process: ['Board Meeting', 'EGM', 'File STK-2', 'Strike Off'],
+        timeline: '3-6 months',
+        faqs: []
     }
 };
 
