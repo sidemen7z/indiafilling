@@ -1619,12 +1619,59 @@ export const serviceDetails = {
 
     // Business Setup - New
     'Public Limited Company': {
-        description: 'A Public Limited Company is a type of company that offers shares to the general public and has limited liability. It is ideal for large businesses looking to raise capital from the public.',
-        benefits: ['Ability to raise capital from public', 'Limited liability protection', 'Perpetual succession', 'Greater credibility', 'Easy transfer of ownership'],
-        documents: ['PAN Card of Directors', 'Aadhaar Card of Directors', 'Address Proof', 'Passport Photos', 'Registered Office Proof'],
-        process: ['Name Approval', 'DSC & DIN', 'Draft MOA & AOA', 'File SPICe+ Form', 'Certificate of Incorporation'],
-        timeline: '15-20 working days',
-        faqs: []
+        description: `A Public Limited Company (PLC) is a type of business entity that offers shares to the general public and has limited liability protection. It is governed by the Companies Act, 2013 and is ideal for large businesses looking to raise substantial capital from the public through stock exchanges. PLCs can issue shares, debentures, and bonds to the general public, making them suitable for businesses with ambitious growth plans. The minimum requirement is 7 shareholders (no maximum limit), 3 directors, and at least one resident director who has stayed in India for 182+ days in the previous calendar year.`,
+        benefits: [
+            'Can raise massive capital by issuing shares and bonds to the general public',
+            'Limited liability - shareholders\' personal assets are protected',
+            'Enhanced credibility and public image attracts investors and partners',
+            'Shares are freely transferable on stock exchanges providing liquidity',
+            'Perpetual succession - company exists independent of its members',
+            'Better access to financing with favorable loan terms from banks',
+            'Attracts skilled professionals due to growth opportunities',
+            'No maximum limit on shareholders or paid-up capital'
+        ],
+        documents: [
+            'PAN and Aadhaar cards of all directors (self-attested)',
+            'Identity proof - Voter ID, Driving License, Aadhaar, or Passport',
+            'Address proof (electricity/water bill, bank statement - not older than 2 months)',
+            'Latest passport-sized photographs of all directors',
+            'Digital Signature Certificate (DSC) for all directors',
+            'Director Identification Number (DIN) for all directors',
+            'Proof of registered office address (utility bill, property tax)',
+            'No Objection Certificate (NOC) from property owner',
+            'Rent agreement or sale deed of office premises',
+            'Memorandum of Association (MoA) and Articles of Association (AoA)'
+        ],
+        process: [
+            'Obtain Digital Signature Certificate (DSC) for all proposed directors',
+            'Apply for Director Identification Number (DIN) for each director',
+            'Apply to ROC for unique company name reservation',
+            'Draft Memorandum of Association (MoA) and Articles of Association (AoA)',
+            'File SPICe+ form on MCA portal (covers incorporation, DIN, PAN, TAN, GST)',
+            'Submit all required documents with the incorporation forms',
+            'ROC verification and processing of application',
+            'Receive Certificate of Incorporation with CIN (Corporate ID Number)',
+            'File Form INC-20A (Declaration of business commencement)'
+        ],
+        timeline: '15-25 working days',
+        faqs: [
+            {
+                question: 'What is the minimum capital required for a Public Limited Company?',
+                answer: 'There is no minimum authorized capital requirement for a Public Limited Company in India as per the Companies (Amendment) Act, 2015. However, companies typically maintain adequate capital for credibility.'
+            },
+            {
+                question: 'How many shareholders and directors are required?',
+                answer: 'A Public Limited Company requires a minimum of 7 shareholders (no maximum limit) and a minimum of 3 directors. At least one director must be a resident of India (stayed 182+ days in previous year).'
+            },
+            {
+                question: 'Can a Public Limited Company be listed on stock exchange?',
+                answer: 'Yes, a Public Limited Company can get listed on stock exchanges like BSE or NSE by fulfilling SEBI regulations and listing requirements. However, registration as PLC does not automatically mean listing.'
+            },
+            {
+                question: 'What is the difference between Public and Private Limited Company?',
+                answer: 'A Public Limited Company can offer shares to the public, requires minimum 7 shareholders and 3 directors, and has freely transferable shares. A Private Limited Company restricts share transfer, requires only 2 shareholders and 2 directors, and cannot invite public subscription.'
+            }
+        ]
     },
     'Nidhi Company': {
         description: 'Nidhi Company is a type of NBFC that promotes thrift and savings among its members. It accepts deposits and lends only to its members.',
@@ -1679,20 +1726,109 @@ export const serviceDetails = {
 
     // Labour Compliance - New
     'EPF Registration': {
-        description: 'Employees Provident Fund (EPF) registration is mandatory for establishments with 20+ employees. It provides retirement benefits to employees.',
-        benefits: ['Employee welfare', 'Tax benefits', 'Retirement security', 'Government compliance', 'Loan facility for employees'],
-        documents: ['Company Registration', 'PAN & TAN', 'Address Proof', 'Employee Details', 'Bank Details'],
-        process: ['Online Registration', 'Document Upload', 'Verification', 'PF Code Allotment'],
-        timeline: '7-10 working days',
-        faqs: []
+        description: `EPF Registration is the process through which an establishment or employer registers with the Employees' Provident Fund Organisation (EPFO) to participate in the mandatory savings and pension scheme. It is a crucial social security initiative designed to help employees build a retirement corpus through regular contributions from both the employee and the employer. This registration ensures that businesses stay compliant with regulatory requirements while providing financial security to their workforce during retirement, medical emergencies, or unforeseen circumstances. Registration is mandatory for establishments with 20 or more employees.`,
+        benefits: [
+            'Enables seamless handling of statutory requirements and TDS deductions',
+            'Provides a reliable financial safety net for employees and families',
+            'PF accounts are portable and can be transferred when changing jobs',
+            'Automatic enrollment in Employee Pension Scheme (EPS) for retirement',
+            'Accumulated funds can be withdrawn for education, marriage, or home purchase',
+            'Emergency partial withdrawals available for medical needs',
+            'Tax benefits under Section 80C of Income Tax Act',
+            'Interest earned on PF balance is tax-free up to specified limits'
+        ],
+        documents: [
+            'Business Registration Certificate (COI, Partnership Deed, or Shop Act License)',
+            'PAN Card of the business entity and all Directors/Partners',
+            'Proof of Address (Utility bills, Rental agreement, or Property tax)',
+            'Bank Account details (Cancelled cheque and Bank statement)',
+            'Digital Signature Certificate (DSC) of the authorized signatory',
+            'Comprehensive Employee List (Name, DOB, Father\'s Name, Aadhaar, PAN)',
+            'Employment Details (Joining date and salary breakup)',
+            'Specimen Signature on company letterhead',
+            'Form 5A (Information regarding ownership of the business)'
+        ],
+        process: [
+            'Visit Shram Suvidha Portal (USSP) and create organization account',
+            'Review prerequisites for EPFO-ESIC registration',
+            'Fill registration form with establishment details and nature of business',
+            'Provide count and details of current employees',
+            'Upload mandatory documents including PAN, address proof, cancelled cheque',
+            'Authenticate application using Digital Signature Certificate',
+            'Final review and submission of application to EPFO',
+            'Department verification of documents and application',
+            'Receive unique PF Establishment Code and registration number'
+        ],
+        timeline: '7-15 working days',
+        faqs: [
+            {
+                question: 'Is EPF registration mandatory for all businesses?',
+                answer: 'EPF registration is mandatory for establishments with 20 or more employees. However, smaller businesses can register voluntarily to provide benefits to their employees.'
+            },
+            {
+                question: 'What is the contribution rate for EPF?',
+                answer: 'Both employee and employer contribute 12% of the basic salary. Out of employer\'s 12%, 8.33% goes to EPS (Pension Scheme) and 3.67% to EPF.'
+            },
+            {
+                question: 'What is the deadline to register for EPF?',
+                answer: 'Businesses must register within one month of reaching the 20-employee threshold to avoid penalties and interest charges.'
+            },
+            {
+                question: 'What happens if I don\'t register for EPF?',
+                answer: 'Non-compliance can lead to heavy penalties (up to ₹5,000 per month), interest on delayed payments (12% per annum), and legal action including imprisonment.'
+            }
+        ]
     },
     'ESI Registration': {
-        description: 'Employees State Insurance (ESI) provides medical, sickness, maternity, and other benefits to employees earning up to ₹21,000/month.',
-        benefits: ['Medical benefits', 'Sickness benefits', 'Maternity benefits', 'Disability benefits', 'Dependents benefits'],
-        documents: ['Company Registration', 'PAN', 'Employee Details', 'Bank Details', 'Address Proof'],
-        process: ['Online Registration', 'Document Upload', 'Verification', 'ESI Code Allotment'],
+        description: `ESI Registration is a mandatory requirement under the Employee State Insurance Act, 1948, for businesses with 10 or more employees (threshold varies by state, some require 20+). It is a self-financing social security and health insurance scheme managed by the ESIC (Employees' State Insurance Corporation). This scheme provides employees earning up to ₹21,000 per month with full medical care and financial assistance during periods of sickness, maternity, or employment-related injury. ESI is one of the most comprehensive social security schemes in India, covering medical expenses for the insured and their dependents.`,
+        benefits: [
+            'Comprehensive medical care for insured person and family members from day one',
+            'Maternity benefits with paid leave and medical assistance during pregnancy',
+            'Disability compensation for temporary or permanent workplace injuries',
+            'Monthly pension for dependents in case of employee death due to job injury',
+            'Reimbursement of funeral expenses up to ₹15,000',
+            'Unemployment allowance (Atal Bimit Vyakti Kalyan Yojana) for involuntary job loss',
+            'Confinement expenses for insured women outside ESI hospitals',
+            'Vocational rehabilitation for permanently disabled employees'
+        ],
+        documents: [
+            'Registration Certificate of the Business (Shops & Establishments Act or Companies Act)',
+            'PAN Card of the business and all stakeholders',
+            'Address Proof of the registered office (Lease deed or Property Tax)',
+            'List of all employees with Aadhaar and bank details',
+            'Bank Account information (Cancelled cheque or Bank statement)',
+            'Monthly salary details of all eligible employees',
+            'Nomination forms for each employee',
+            'Digital Signature Certificate of authorized signatory'
+        ],
+        process: [
+            'Register on ESIC portal/Shram Suvidha portal to create login credentials',
+            'Complete Employer Registration Form with business and branch details',
+            'Upload required identity, address, and business proofs',
+            'Link with Common Registration (integrates with other labour licenses)',
+            'Department reviews application and documentation',
+            'Receive unique 17-digit ESI Registration Number',
+            'Register employees to generate their ESI numbers and Pehchan Cards'
+        ],
         timeline: '7-10 working days',
-        faqs: []
+        faqs: [
+            {
+                question: 'Who is eligible for ESI benefits?',
+                answer: 'Employees earning a gross salary of ₹21,000 per month or less are eligible. For persons with disabilities, the limit is ₹25,000 per month.'
+            },
+            {
+                question: 'What are the ESI contribution rates?',
+                answer: 'The employer contributes 3.25% and the employee contributes 0.75% of the wages, making a total contribution of 4% of wages.'
+            },
+            {
+                question: 'Are temporary and contract workers covered under ESI?',
+                answer: 'Yes, both temporary and contract workers are covered under ESI if they meet the wage criteria and work in a covered establishment.'
+            },
+            {
+                question: 'Is ESI registration mandatory for IT companies?',
+                answer: 'Yes, ESI registration is mandatory for IT companies if the employee count exceeds the threshold (10 or 20 depending on the state) and employees earn within the wage limit.'
+            }
+        ]
     },
     'Shops & Establishment': {
         description: 'Shops & Establishment Act registration is mandatory for all commercial establishments to regulate working conditions.',
@@ -1795,20 +1931,106 @@ export const serviceDetails = {
         faqs: []
     },
     'Copyright Registration': {
-        description: 'Legal protection for original creative works including literary, artistic, musical, and software works.',
-        benefits: ['Legal ownership', 'Infringement protection', 'Commercial exploitation', 'International protection'],
-        documents: ['Work Copies', 'Creator Details', 'Authorization Letter', 'Identity Proof'],
-        process: ['Application Filing', 'Examination', 'Objections (if any)', 'Registration Certificate'],
-        timeline: '2-3 months',
-        faqs: []
+        description: `Copyright registration is a legal process that grants creators exclusive rights over their original works—be they literary, musical, artistic, or software. In India, this protection is governed by the Copyright Act, 1957, which ensures that an individual or organization holding copyright can control the reproduction, distribution, adaptation, and public performance of their work. The process is administered by the Registrar of Copyrights and provides a legal framework to protect the expression of ideas in a tangible form. Beyond protection, registration offers additional benefits like legal remedies against infringement, eligibility for commercial licensing, and international recognition under treaties like the Berne Convention.`,
+        benefits: [
+            'Provides strong legal protection as prima facie evidence of ownership in court',
+            'Grants exclusive control over reproduction, distribution, performance, and adaptation',
+            'Creates official government record establishing authorship',
+            'Acts as deterrent against infringement with legal enforceability',
+            'Simplifies process of initiating legal proceedings and claiming statutory damages',
+            'Enables creators to license, sell, or transfer work for monetization',
+            'Aligns with international standards (Berne Convention) for global recognition',
+            'Protection lasts for lifetime plus 60 years after author\'s death'
+        ],
+        documents: [
+            'Two copies of the work (physical or digital)',
+            'Proof of Identity for author, owner, or authorized agent',
+            'No-Objection Certificate (NOC) if applicant is not the author',
+            'Power of Attorney if agent is filing on behalf of creator',
+            'Source Code (for software) - First and last 10 pages',
+            'Documents confirming ownership if transferred from original author',
+            'Photographs of artistic works or screenshots of digital works'
+        ],
+        process: [
+            'Prepare all necessary documents and fill out Form XIV',
+            'File application online via Copyright Office portal',
+            'Receive Diary Number (unique tracking ID)',
+            'Mandatory 30-day waiting period for third-party objections',
+            'Scrutiny by Registrar to ensure compliance and originality',
+            'Respond to any discrepancies or objections raised',
+            'Issuance of Copyright Registration Certificate'
+        ],
+        timeline: '6-12 months (includes 30-day mandatory waiting period)',
+        faqs: [
+            {
+                question: 'What works are eligible for copyright protection?',
+                answer: 'Literary works (books, software, articles), artistic works (paintings, logos, photographs), musical works (compositions, lyrics), cinematograph films, and sound recordings are eligible for copyright protection.'
+            },
+            {
+                question: 'Is copyright registration mandatory in India?',
+                answer: 'No, copyright exists automatically upon creation. However, registration is highly recommended as it serves as prima facie evidence in court and is essential for taking legal action and claiming damages.'
+            },
+            {
+                question: 'What is the difference between copyright and trademark?',
+                answer: 'Copyright protects creative expressions and original works (books, music, art, software), while trademarks protect brand identifiers like names, logos, and slogans used in commerce.'
+            },
+            {
+                question: 'How long does copyright protection last?',
+                answer: 'For original works, copyright lasts for the lifetime of the author plus 60 years after death. For anonymous works and works of organizations, it lasts 60 years from publication date.'
+            }
+        ]
     },
     'Patent Registration': {
-        description: 'Protect your inventions with patent registration providing exclusive rights for up to 20 years.',
-        benefits: ['Exclusive rights', 'Commercial monopoly', 'Licensing opportunities', 'Innovation protection'],
-        documents: ['Invention Details', 'Drawings/Diagrams', 'Inventor Details', 'Claims Document'],
-        process: ['Patent Search', 'Application Filing', 'Examination', 'Grant'],
-        timeline: '3-5 years',
-        faqs: []
+        description: `Patent registration is a legal process under intellectual property law that provides an inventor with exclusive rights over their invention. It restricts third parties from making, using, selling, or importing the invention without authorization for a specified period, typically 20 years. In India, patents are regulated by the Indian Patent Act, 1970. To be patentable, an invention must be novel (new), involve an inventive step (non-obvious to a skilled person), and have industrial applicability. This applies to various sectors including engineering, chemicals, pharmaceuticals, biotechnology, and software (with technical contribution).`,
+        benefits: [
+            'Provides 20-year monopoly on commercial use of the invention',
+            'Enables revenue generation through licensing or selling technology',
+            'Establishes business as an innovation leader with competitive advantage',
+            'Creates valuable intangible assets that increase company valuation',
+            'Enhances credibility when seeking funding from investors',
+            'Enables legal action including injunctions and damages against infringers',
+            'Can be used as collateral for securing business loans',
+            'Provides recognition and prestige to inventors'
+        ],
+        documents: [
+            'Form 1: Application for grant of patent',
+            'Form 2: Provisional or complete specification (technical details, drawings, claims)',
+            'Form 3: Statement regarding foreign applications (if any)',
+            'Form 5: Declaration of inventorship',
+            'Form 26: Power of Attorney (if filed through agent)',
+            'Priority Documents (if claiming priority from foreign filing)',
+            'Detailed drawings and diagrams of the invention',
+            'Proof of right to file (if applicant is not the inventor)'
+        ],
+        process: [
+            'Conduct novelty/patent search to ensure invention hasn\'t been disclosed before',
+            'Prepare technical specifications (Provisional or Complete)',
+            'Submit Form 1 and Form 2 to Indian Patent Office',
+            'Application published in Patent Journal (after 18 months or early publication)',
+            'File Request for Examination (Form 18) to initiate examination',
+            'Receive and respond to First Examination Report (FER)',
+            'Address technical and legal objections raised by examiner',
+            'Grant of patent and issuance of certificate'
+        ],
+        timeline: '1-3 years (from filing to grant)',
+        faqs: [
+            {
+                question: 'What cannot be patented in India?',
+                answer: 'Discoveries of scientific principles, abstract theories, mathematical methods, surgical/medical methods, inventions contrary to public morality, and traditional knowledge cannot be patented in India.'
+            },
+            {
+                question: 'Can software be patented in India?',
+                answer: 'Software per se is not patentable. However, software that has a "technical contribution" or is used in conjunction with hardware to produce a technical effect may be patentable.'
+            },
+            {
+                question: 'What is a Provisional Patent Application?',
+                answer: 'A provisional application is a temporary filing that secures a priority date while the invention is still under development. A complete specification must be filed within 12 months of the provisional filing.'
+            },
+            {
+                question: 'How long is a patent valid in India?',
+                answer: 'Patents in India are valid for 20 years from the date of filing, subject to annual maintenance fee payments. After 20 years, the invention enters the public domain.'
+            }
+        ]
     },
     'Patent Search': {
         description: 'Comprehensive patent search to assess patentability and identify prior art.',
@@ -1847,12 +2069,56 @@ export const serviceDetails = {
 
     // MCA Compliance - New
     'Company Compliance': {
-        description: 'Annual compliance package for Private Limited Companies including all statutory filings.',
-        benefits: ['Complete compliance', 'Avoid penalties', 'Maintain active status', 'Expert handling'],
-        documents: ['Financial Statements', 'Board Resolutions', 'Director Details', 'ROC Documents'],
-        process: ['Board Meetings', 'AGM', 'AOC-4 Filing', 'MGT-7 Filing'],
-        timeline: 'Annual cycle',
-        faqs: []
+        description: `Annual compliance for Private Limited Companies involves a set of mandatory filings and meetings required under the Companies Act, 2013 to maintain legal standing and avoid penalties. Key requirements include conducting minimum 4 board meetings per year, holding Annual General Meeting (AGM) within 6 months of financial year end, and filing Form AOC-4 (financial statements) and Form MGT-7 (annual return) with ROC. Non-compliance can result in penalties of ₹100 per day per form, director disqualification, and potential striking off of the company.`,
+        benefits: [
+            'Maintain active company status with Registrar of Companies',
+            'Avoid heavy penalties (₹100/day/form for delayed filing)',
+            'Prevent director disqualification and legal consequences',
+            'Build credibility with banks, investors, and partners',
+            'Ensure smooth business operations and contract execution',
+            'Meet statutory requirements under Companies Act, 2013',
+            'Expert handling ensures accurate and timely filings',
+            'Comprehensive compliance reducing stress on management'
+        ],
+        documents: [
+            'Financial Statements (Balance Sheet, P&L, Cash Flow)',
+            'Auditor\'s Report from qualified Chartered Accountant',
+            'Board Resolutions for approval of financials',
+            'Director Details and DIN information',
+            'Shareholding Pattern and register of members',
+            'Minutes of Board Meetings and AGM',
+            'Form DIR-12 (if any director changes)',
+            'Digital Signature Certificate of authorized signatory'
+        ],
+        process: [
+            'Conduct minimum 4 Board Meetings (gap max 120 days)',
+            'Prepare and finalize financial statements',
+            'Get financial statements audited by CA',
+            'Hold Annual General Meeting within 6 months of FY end',
+            'File Form AOC-4 within 30 days of AGM',
+            'File Form MGT-7/MGT-7A within 60 days of AGM',
+            'File DIR-3 KYC for all directors by September 30th',
+            'File ITR-6 (Company Income Tax Return)'
+        ],
+        timeline: 'Annual cycle (filings due after AGM)',
+        faqs: [
+            {
+                question: 'What are the penalties for late filing of AOC-4 and MGT-7?',
+                answer: 'The penalty is ₹100 per day for each form filed late. This can accumulate to significant amounts if compliance is delayed for months. Additionally, prolonged non-compliance can lead to director disqualification.'
+            },
+            {
+                question: 'When should the AGM be held?',
+                answer: 'For the first AGM, it should be held within 9 months from the first financial year end. For subsequent years, the AGM must be held within 6 months from the end of the financial year (September 30th for March year-end).'
+            },
+            {
+                question: 'What is the difference between Form AOC-4 and MGT-7?',
+                answer: 'Form AOC-4 is for filing financial statements (balance sheet, P&L, audit report) within 30 days of AGM. Form MGT-7 is the annual return containing shareholding pattern, director info, and company activities, filed within 60 days of AGM.'
+            },
+            {
+                question: 'Is DIR-3 KYC mandatory every year?',
+                answer: 'Yes, every director who has been allotted a DIN must file DIR-3 KYC annually by September 30th. Failure to file results in a penalty of ₹5,000 and DIN deactivation until compliance.'
+            }
+        ]
     },
     'LLP Compliance': {
         description: 'Annual compliance package for LLPs including Form 11 and Form 8 filings.',
