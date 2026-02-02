@@ -2059,12 +2059,56 @@ export const serviceDetails = {
 
     // ISO & Certifications - New
     'FSSAI License': {
-        description: 'FSSAI License is required for medium to large food businesses with higher turnover or operations.',
-        benefits: ['Legal authorization', 'Consumer trust', 'Market access', 'Quality assurance'],
-        documents: ['Business Registration', 'Food Safety Plan', 'Premises Details', 'Product List'],
-        process: ['Application Filing', 'Document Verification', 'Inspection', 'License Issuance'],
-        timeline: '30-60 working days',
-        faqs: []
+        description: `FSSAI License is mandatory for food businesses in India under the Food Safety and Standards Authority of India. There are three types: Basic Registration (turnover < ₹12 lakhs), State License (₹12 lakhs - ₹20 crores), and Central License (> ₹20 crores or for importers/exporters). All food business operators including manufacturers, processors, storage units, restaurants, caterers, and online food sellers must obtain appropriate FSSAI registration. The license is valid for 1-5 years and ensures compliance with food safety standards.`,
+        benefits: [
+            'Legal authorization to operate food business in India',
+            'Display 14-digit FSSAI number on products for consumer trust',
+            'Required for listing on Swiggy, Zomato, and other platforms',
+            'Access to government and institutional markets',
+            'Proof of compliance with food safety standards',
+            'Enhanced brand credibility and customer confidence',
+            'Protection from legal penalties up to ₹5 lakhs',
+            'Enables food import/export with Central License'
+        ],
+        documents: [
+            'Photo ID of Food Business Operator (Aadhaar, PAN, Passport)',
+            'Address proof of business premises',
+            'Business registration certificate or partnership deed',
+            'List of food products to be manufactured/sold',
+            'Food Safety Management Plan (for State/Central License)',
+            'Layout plan of processing unit (for manufacturers)',
+            'List of equipment and machinery with capacity',
+            'NOC from municipality or health department (if applicable)'
+        ],
+        process: [
+            'Determine license type based on turnover and operations',
+            'Register on FoSCoS portal (foscos.fssai.gov.in)',
+            'Fill Form A (Basic) or Form B (State/Central) with business details',
+            'Upload required documents in prescribed format',
+            'Pay applicable fees online (varies by license type and validity)',
+            'Submit application for review',
+            'Inspection by food safety officer (for State/Central)',
+            'Receive FSSAI certificate with 14-digit license number'
+        ],
+        timeline: '7 days (Basic), 30-60 days (State/Central)',
+        faqs: [
+            {
+                question: 'Which FSSAI license type do I need?',
+                answer: 'Basic Registration for turnover < ₹12 lakhs, State License for ₹12 lakhs to ₹20 crores, Central License for turnover > ₹20 crores or if you import/export food products.'
+            },
+            {
+                question: 'Is FSSAI mandatory for cloud kitchens and home bakers?',
+                answer: 'Yes, all food businesses including cloud kitchens, home bakers, tiffin services, and online food sellers must obtain at least FSSAI Basic Registration.'
+            },
+            {
+                question: 'What is the penalty for operating without FSSAI?',
+                answer: 'Operating without FSSAI license can attract penalty up to ₹5 lakhs and/or imprisonment up to 6 months. The business can also be shut down.'
+            },
+            {
+                question: 'How do I renew my FSSAI license?',
+                answer: 'Apply for renewal 30-180 days before expiry through FoSCoS portal. Late renewal attracts ₹100/day penalty for State/Central Licenses.'
+            }
+        ]
     },
 
     // MCA Compliance - New
@@ -2121,12 +2165,54 @@ export const serviceDetails = {
         ]
     },
     'LLP Compliance': {
-        description: 'Annual compliance package for LLPs including Form 11 and Form 8 filings.',
-        benefits: ['Complete compliance', 'Avoid penalties', 'Maintain active status', 'Expert handling'],
-        documents: ['Financial Statements', 'Partner Details', 'Contribution Statement'],
-        process: ['Financial Closure', 'Form 11 Filing', 'Form 8 Filing'],
-        timeline: 'Annual cycle',
-        faqs: []
+        description: `Annual compliance for Limited Liability Partnerships (LLPs) in India involves mandatory filings under the LLP Act, 2008, primarily Form 11 (Annual Return) and Form 8 (Statement of Account & Solvency). Form 11 must be filed by May 30th (within 60 days of FY end) providing details of partners and their contributions. Form 8 must be filed by October 30th (within 30 days from 6 months of FY end) reporting the LLP's financial position. Non-compliance attracts ₹100 per day penalty per form with no upper limit.`,
+        benefits: [
+            'Maintain active LLP status with Registrar of Companies',
+            'Avoid heavy penalties (₹100/day/form with no cap)',
+            'Prevent LLP from being struck off for non-compliance',
+            'Lower compliance burden compared to Private Limited Companies',
+            'No requirement of AGM or detailed board meetings',
+            'Expert handling ensures accurate and timely filings',
+            'Complete package covering all annual statutory requirements',
+            'Includes ITR-5 filing assistance'
+        ],
+        documents: [
+            'Statement of Account & Solvency (financial statements)',
+            'Partner contribution details and any changes',
+            'LLP Registration Certificate and PAN',
+            'Bank statements for the financial year',
+            'Details of designated partners with DIN',
+            'Digital Signature Certificate of designated partner',
+            'Income and expense details for ITR filing',
+            'Copy of partnership agreement (if amended)'
+        ],
+        process: [
+            'Prepare and finalize financial statements',
+            'Get accounts certified by CA (if turnover > ₹40L or contribution > ₹25L)',
+            'File Form 11 (Annual Return) by May 30th',
+            'File Form 8 (Statement of Account & Solvency) by October 30th',
+            'File Income Tax Return (ITR-5) by July 31st/Sept 30th',
+            'Maintain proper books of accounts at registered office'
+        ],
+        timeline: 'Annual cycle (Form 11 by May 30, Form 8 by Oct 30)',
+        faqs: [
+            {
+                question: 'What is the penalty for late filing of Form 11 and Form 8?',
+                answer: 'The penalty is ₹100 per day for each form filed late, with no upper limit. This can accumulate to significant amounts if compliance is delayed for months.'
+            },
+            {
+                question: 'Is Form 8 certification by CA mandatory?',
+                answer: 'Form 8 must be certified by a practicing CA, CS, or CWA. However, tax audit is mandatory only if the LLP\'s annual turnover exceeds ₹40 lakh or partner contribution exceeds ₹25 lakh.'
+            },
+            {
+                question: 'Can a newly incorporated LLP skip Form 11 for the first year?',
+                answer: 'If an LLP was incorporated on or after October 1st of a financial year, it may extend its first financial year or filing may be optional for that initial period.'
+            },
+            {
+                question: 'What is the difference between Form 11 and Form 8?',
+                answer: 'Form 11 is the Annual Return containing partner details, contributions, and changes. Form 8 is the Statement of Account & Solvency containing financial position (assets, liabilities) and solvency declaration.'
+            }
+        ]
     },
     'OPC Compliance': {
         description: 'Annual compliance package for One Person Companies with simplified requirements.',
