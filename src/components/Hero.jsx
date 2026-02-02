@@ -122,7 +122,7 @@ const Hero = () => {
                 <i className={`fas fa-search ${styles.searchIcon}`}></i>
                 <input
                   type="text"
-                  placeholder="Search for services (e.g., GST, Trademark, ITR)..."
+                  placeholder="Search services..."
                   className={styles.searchInput}
                   value={searchQuery}
                   onChange={handleSearchChange}
