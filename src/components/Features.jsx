@@ -34,11 +34,6 @@ const Features = () => {
       description: 'Just 3 simple steps process',
     },
     {
-      icon: 'fas fa-bullseye',
-      title: 'IT Support',
-      description: 'Highly Qualified IT team with innovative solutions',
-    },
-    {
       icon: 'fas fa-headphones',
       title: 'Customer Care',
       description: 'Humble and Knowledgeful Customer Care ready to help in any difficulty',
