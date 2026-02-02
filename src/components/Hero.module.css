@@ -93,8 +93,8 @@
 }
 
 .textContent {
-  min-height: 180px;
-  /* Fixed min-height to prevent layout shifts during slider transitions */
+  height: 160px;
+  /* Fixed height to prevent layout shifts during slider transitions */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -349,7 +349,7 @@
   }
 
   .textContent {
-    min-height: 140px;
+    height: 120px;
     padding: 0 10px;
   }
 
@@ -398,7 +398,7 @@
   }
 
   .textContent {
-    min-height: 120px;
+    height: 100px;
   }
 
   .heroTitle {
@@ -437,7 +437,7 @@
   }
 
   .textContent {
-    min-height: 100px;
+    height: 85px;
   }
 
   .heroTitle {
@@ -477,17 +477,9 @@
   text-align: center;
   position: relative;
   z-index: 2;
-}
-
-.textContent {
-  min-height: 260px;
-  /* Use min-height instead of fixed height */
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  /* Center horizontally too */
-  margin-bottom: 20px;
 }
 
 .searchContainer {
